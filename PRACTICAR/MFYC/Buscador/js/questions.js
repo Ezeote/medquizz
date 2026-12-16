@@ -3080,7 +3080,7 @@ let questions = [
     "id": 171,
     "discipline": "Medicina Familiar",
     "SISTEMA": "Endocrino y Metabólico",
-    "TEMA": "Distiroidismos e hipertiroidismo",
+    "TEMA": "Distiroidismos (hipo e hipertiroidismo)",
     "question": "VIÑETA 5 </br> V.G sexo femenino, 50 años, viuda, vive sola. 3 hijos. MC: Control con paraclínica. EA: Concurre a control con Paraclínica que le indicó médica de familia por síntomas que presenta desde hace aproximadamente 3 meses de evolución luego que le robaran la casa, caracterizado por presentar irritabilidad, palpitaciones, astenia e intolerancia al calor. Refiere dificultad para realizar las tareas habituales y adelgazamiento en este último tiempo. También manifiesta preocupación porque hace 3 meses no tiene su menstruación. Refiere episodios de deposiciones líquidas, a veces semilíquidas, sin sangre ni pus, casi todos los días hace 1 mes y medio, sin fiebre, a veces acompañado de dolor abdominal tipo cólico que calma con deposiciones. AP: vitíligo y tabaquista en fase de precontemplación. Se le realizó paraclínica de control en donde tenía un TSH < 0.5 uU/ml. Al examen físico se destaca: Peso: 50kg Altura: 1,61m. IMC: 19,28 PA: 130/70mmHg. Piel y mucosas: Normocoloreada. Piel Cálida y húmeda. Ojos: retracción palpebral. Cuello: se palpa tiroides, o visible en la inspección. CV: 95 lpm, ruidos normofonéticos, Resto s/p. </br> Con respecto al diagnóstico clínico presuntivo del motivo de consulta en esta paciente:",
     "options": [
       "a. Posiblemente se debe a síntomas vinculados al climaterio.",
@@ -3098,7 +3098,7 @@ let questions = [
     "id": 172,
     "discipline": "Medicina Familiar",
     "SISTEMA": "Endocrino y Metabólico",
-    "TEMA": "Distiroidismos e hipertiroidismo",
+    "TEMA": "Distiroidismos (hipo e hipertiroidismo)",
     "question": "VIÑETA 5 </br> V.G sexo femenino, 50 años, viuda, vive sola. 3 hijos. MC: Control con paraclínica. EA: Concurre a control con Paraclínica que le indicó médica de familia por síntomas que presenta desde hace aproximadamente 3 meses de evolución luego que le robaran la casa, caracterizado por presentar irritabilidad, palpitaciones, astenia e intolerancia al calor. Refiere dificultad para realizar las tareas habituales y adelgazamiento en este último tiempo. También manifiesta preocupación porque hace 3 meses no tiene su menstruación. Refiere episodios de deposiciones líquidas, a veces semilíquidas, sin sangre ni pus, casi todos los días hace 1 mes y medio, sin fiebre, a veces acompañado de dolor abdominal tipo cólico que calma con deposiciones. AP: vitíligo y tabaquista en fase de precontemplación. Se le realizó paraclínica de control en donde tenía un TSH < 0.5 uU/ml. Al examen físico se destaca: Peso: 50kg Altura: 1,61m. IMC: 19,28 PA: 130/70mmHg. Piel y mucosas: Normocoloreada. Piel Cálida y húmeda. Ojos: retracción palpebral. Cuello: se palpa tiroides, o visible en la inspección. CV: 95 lpm, ruidos normofonéticos, Resto s/p. </br> Con respecto a los síntomas y signos clínicos en esta paciente:",
     "options": [
       "a. La labilidad emocional no se utiliza para la agrupación sindromática ni en el diagnóstico clínico.",
@@ -3116,7 +3116,7 @@ let questions = [
     "id": 173,
     "discipline": "Medicina Familiar",
     "SISTEMA": "Endocrino y Metabólico",
-    "TEMA": "Distiroidismos e hipertiroidismo",
+    "TEMA": "Distiroidismos (hipo e hipertiroidismo)",
     "question": "VIÑETA 5 </br> V.G sexo femenino, 50 años, viuda, vive sola. 3 hijos. MC: Control con paraclínica. EA: Concurre a control con Paraclínica que le indicó médica de familia por síntomas que presenta desde hace aproximadamente 3 meses de evolución luego que le robaran la casa, caracterizado por presentar irritabilidad, palpitaciones, astenia e intolerancia al calor. Refiere dificultad para realizar las tareas habituales y adelgazamiento en este último tiempo. También manifiesta preocupación porque hace 3 meses no tiene su menstruación. Refiere episodios de deposiciones líquidas, a veces semilíquidas, sin sangre ni pus, casi todos los días hace 1 mes y medio, sin fiebre, a veces acompañado de dolor abdominal tipo cólico que calma con deposiciones. AP: vitíligo y tabaquista en fase de precontemplación. Se le realizó paraclínica de control en donde tenía un TSH < 0.5 uU/ml. Al examen físico se destaca: Peso: 50kg Altura: 1,61m. IMC: 19,28 PA: 130/70mmHg. Piel y mucosas: Normocoloreada. Piel Cálida y húmeda. Ojos: retracción palpebral. Cuello: se palpa tiroides, o visible en la inspección. CV: 95 lpm, ruidos normofonéticos, Resto s/p. </br> En cuanto a la evaluación con paraclínica, para la confirmación diagnóstica se solicitará:",
     "options": [
       "a. Perfil endocrinológico completo y valoración de la función renal",
@@ -3134,7 +3134,7 @@ let questions = [
     "id": 174,
     "discipline": "Medicina Familiar",
     "SISTEMA": "Endocrino y Metabólico",
-    "TEMA": "Distiroidismos e hipertiroidismo",
+    "TEMA": "Distiroidismos (hipo e hipertiroidismo)",
     "question": "VIÑETA 5 </br> V.G sexo femenino, 50 años, viuda, vive sola. 3 hijos. MC: Control con paraclínica. EA: Concurre a control con Paraclínica que le indicó médica de familia por síntomas que presenta desde hace aproximadamente 3 meses de evolución luego que le robaran la casa, caracterizado por presentar irritabilidad, palpitaciones, astenia e intolerancia al calor. Refiere dificultad para realizar las tareas habituales y adelgazamiento en este último tiempo. También manifiesta preocupación porque hace 3 meses no tiene su menstruación. Refiere episodios de deposiciones líquidas, a veces semilíquidas, sin sangre ni pus, casi todos los días hace 1 mes y medio, sin fiebre, a veces acompañado de dolor abdominal tipo cólico que calma con deposiciones. AP: vitíligo y tabaquista en fase de precontemplación. Se le realizó paraclínica de control en donde tenía un TSH < 0.5 uU/ml. Al examen físico se destaca: Peso: 50kg Altura: 1,61m. IMC: 19,28 PA: 130/70mmHg. Piel y mucosas: Normocoloreada. Piel Cálida y húmeda. Ojos: retracción palpebral. Cuello: se palpa tiroides, o visible en la inspección. CV: 95 lpm, ruidos normofonéticos, Resto s/p. </br> Con respecto al tratamiento en esta paciente:",
     "options": [
       "a. La indicación de 5mg/día de metimazol repartido en 2 a 3 veces al día es una de las opciones terapéuticas de inicio",
@@ -5328,7 +5328,7 @@ let questions = [
     "id": 290,
     "discipline": "Medicina Familiar",
     "SISTEMA": "Endocrino y Metabólico",
-    "TEMA": "Distiroidismos e hipertiroidismo",
+    "TEMA": "Distiroidismos (hipo e hipertiroidismo)",
     "question": "VIÑETA 5: V.G sexo femenino, 50 años, viuda, vive sola. 3 hijos. MC: Control con paraclínica. EA: Concurre a control con Paraclínica que le indicó médica de familia por síntomas que presenta desde hace aproximadamente 3 meses de evolución luego que le robaran la casa, caracterizado por presentar irritabilidad, palpitaciones, astenia e intolerancia al calor. Refiere dificultad para realizar las tareas habituales adelgazamiento y en este último tiempo. También manifiesta preocupación porque hace 3 meses no tiene su menstruación. Refiere episodios de deposiciones líquidas, a veces semilíquidas, sin sangre ni pus, casi todos los días hace 1 mes y medio, sin fiebre, a veces acompañado de dolor abdominal tipo cólico que calma con deposiciones. AP: vitíligo y tabaquista en fase de precontemplación. Se le realizó paraclínica de control en donde tenía un TSH < 0.5 uU/ml. Al examen físico se destaca: Peso: 50kg Altura: 1,61m. IMC: 19,28 PA: 130/70mmHg. Piel y mucosas: Normocoloreada. Piel Cálida y húmeda. Ojos: retracción palpebral. Cuello: se palpa tiroides, o visible en la inspección. CV: 95 lpm, ruidos normofonéticos, Resto s/p.\n\nCon respecto al diagnóstico clínico presuntivo del motivo de consulta en esta paciente:",
     "options": [
       "a. Posiblemente se debe a síntomas vinculados al climaterio.",
@@ -5347,7 +5347,7 @@ let questions = [
     "id": 291,
     "discipline": "Medicina Familiar",
     "SISTEMA": "Endocrino y Metabólico",
-    "TEMA": "Distiroidismos e hipertiroidismo",
+    "TEMA": "Distiroidismos (hipo e hipertiroidismo)",
     "question": "VIÑETA 5: V.G sexo femenino, 50 años, viuda, vive sola. 3 hijos. MC: Control con paraclínica. EA: Concurre a control con Paraclínica que le indicó médica de familia por síntomas que presenta desde hace aproximadamente 3 meses de evolución luego que le robaran la casa, caracterizado por presentar irritabilidad, palpitaciones, astenia e intolerancia al calor. Refiere dificultad para realizar las tareas habituales adelgazamiento y en este último tiempo. También manifiesta preocupación porque hace 3 meses no tiene su menstruación. Refiere episodios de deposiciones líquidas, a veces semilíquidas, sin sangre ni pus, casi todos los días hace 1 mes y medio, sin fiebre, a veces acompañado de dolor abdominal tipo cólico que calma con deposiciones. AP: vitíligo y tabaquista en fase de precontemplación. Se le realizó paraclínica de control en donde tenía un TSH < 0.5 uU/ml. Al examen físico se destaca: Peso: 50kg Altura: 1,61m. IMC: 19,28 PA: 130/70mmHg. Piel y mucosas: Normocoloreada. Piel Cálida y húmeda. Ojos: retracción palpebral. Cuello: se palpa tiroides, o visible en la inspección. CV: 95 lpm, ruidos normofonéticos, Resto s/p.\n\nCon respecto a los síntomas y signos clínicos en esta paciente:",
     "options": [
       "a. La labilidad emocional no se utiliza para la agrupación sindromática ni en el diagnóstico clínico.",
@@ -5366,7 +5366,7 @@ let questions = [
     "id": 292,
     "discipline": "Medicina Familiar",
     "SISTEMA": "Endocrino y Metabólico",
-    "TEMA": "Distiroidismos e hipertiroidismo",
+    "TEMA": "Distiroidismos (hipo e hipertiroidismo)",
     "question": "VIÑETA 5: V.G sexo femenino, 50 años, viuda, vive sola. 3 hijos. MC: Control con paraclínica. EA: Concurre a control con Paraclínica que le indicó médica de familia por síntomas que presenta desde hace aproximadamente 3 meses de evolución luego que le robaran la casa, caracterizado por presentar irritabilidad, palpitaciones, astenia e intolerancia al calor. Refiere dificultad para realizar las tareas habituales adelgazamiento y en este último tiempo. También manifiesta preocupación porque hace 3 meses no tiene su menstruación. Refiere episodios de deposiciones líquidas, a veces semilíquidas, sin sangre ni pus, casi todos los días hace 1 mes y medio, sin fiebre, a veces acompañado de dolor abdominal tipo cólico que calma con deposiciones. AP: vitíligo y tabaquista en fase de precontemplación. Se le realizó paraclínica de control en donde tenía un TSH < 0.5 uU/ml. Al examen físico se destaca: Peso: 50kg Altura: 1,61m. IMC: 19,28 PA: 130/70mmHg. Piel y mucosas: Normocoloreada. Piel Cálida y húmeda. Ojos: retracción palpebral. Cuello: se palpa tiroides, o visible en la inspección. CV: 95 lpm, ruidos normofonéticos, Resto s/p.\n\nEn cuanto a la evaluación con paraclínica, para la confirmación diagnóstica se solicitará:",
     "options": [
       "a. Perfil endocrinológico completo y valoración de la función renal",
@@ -5385,7 +5385,7 @@ let questions = [
     "id": 293,
     "discipline": "Medicina Familiar",
     "SISTEMA": "Endocrino y Metabólico",
-    "TEMA": "Distiroidismos e hipertiroidismo",
+    "TEMA": "Distiroidismos (hipo e hipertiroidismo)",
     "question": "VIÑETA 5: V.G sexo femenino, 50 años, viuda, vive sola. 3 hijos. MC: Control con paraclínica. EA: Concurre a control con Paraclínica que le indicó médica de familia por síntomas que presenta desde hace aproximadamente 3 meses de evolución luego que le robaran la casa, caracterizado por presentar irritabilidad, palpitaciones, astenia e intolerancia al calor. Refiere dificultad para realizar las tareas habituales adelgazamiento y en este último tiempo. También manifiesta preocupación porque hace 3 meses no tiene su menstruación. Refiere episodios de deposiciones líquidas, a veces semilíquidas, sin sangre ni pus, casi todos los días hace 1 mes y medio, sin fiebre, a veces acompañado de dolor abdominal tipo cólico que calma con deposiciones. AP: vitíligo y tabaquista en fase de precontemplación. Se le realizó paraclínica de control en donde tenía un TSH < 0.5 uU/ml. Al examen físico se destaca: Peso: 50kg Altura: 1,61m. IMC: 19,28 PA: 130/70mmHg. Piel y mucosas: Normocoloreada. Piel Cálida y húmeda. Ojos: retracción palpebral. Cuello: se palpa tiroides, o visible en la inspección. CV: 95 lpm, ruidos normofonéticos, Resto s/p.\n\nCon respecto al tratamiento en esta paciente:",
     "options": [
       "a. La indicación de 5mg/día de metimazol repartido en 2 a 3 veces al día es una de las opciones terapéuticas de inicio",
@@ -6368,5 +6368,1572 @@ let questions = [
     ],
     "comment": "Correcta: d. El modelo de comunicación centrada en el paciente considera la comunicación terapéutica una competencia clínica esencial basada en la empatía, la exploración de sentimientos, expectativas y vivencias, y su validación para construir una sólida alianza terapéutica. El distanciamiento afectivo rígido, el reduccionismo técnico o usar la escucha para manipular la agenda del paciente contradicen este enfoque (a, b y c incorrectas).",
     "infoQuesto": "1er Parcial 2025"
+  },
+  {
+    "numb": 345,
+    "id": 345,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Oftalmología",
+    "TEMA": "Ojo rojo y patología palpebral (Orzuelo y chalazión)",
+    "question": "Viñeta 1: Paciente de 20 años, antecedentes personales (AP) de atopía. Consulta por cuadro de 3 días de evolución de secreción amarilla espesa en ojo izquierdo, prurito, sensación de cuerpo extraño. Ayer comienza con la misma sintomatología en el ojo derecho. Relata visión borrosa intermitente cuando se acumula abundante secreción. Días previos cursó infección respiratoria alta.<br>1. ¿Qué diagnóstico realiza?",
+    "options": [
+      "a. Conjuntivitis bacteriana",
+      "b. Conjuntivitis viral",
+      "c. Conjuntivitis alérgica",
+      "d. Es necesario cultivo de secreciones"
+    ],
+    "answer": [
+      "a. Conjuntivitis bacteriana"
+    ],
+    "comment": "La secreción amarilla espesa que provoca visión borrosa intermitente al acumularse y compromete inicialmente un ojo extendiéndose rápidamente al contralateral orienta a conjuntivitis bacteriana. El diagnóstico es clínico y no requiere cultivo de rutina.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 346,
+    "id": 346,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Oftalmología",
+    "TEMA": "Ojo rojo y patología palpebral (Orzuelo y chalazión)",
+    "question": "¿Qué tratamiento indica?",
+    "options": [
+      "a. Loratadina 10 mg día por 7 días",
+      "b. Olopatadina 1 gota en cada ojo cada 12 hs por 7 días",
+      "c. Tobramicina 1 gota en cada ojo cada 6 hs por 5 a 7 días",
+      "d. Según resultado de cultivo"
+    ],
+    "answer": [
+      "c. Tobramicina 1 gota en cada ojo cada 6 hs por 5 a 7 días"
+    ],
+    "comment": "Ante una conjuntivitis bacteriana aguda no complicada se indica tratamiento antibiótico tópico (como tobramicina en colirio cada 6 hs durante 5 a 7 días), además de medidas de higiene ocular.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 1: Paciente de 20 años, antecedentes personales (AP) de atopía. Consulta por cuadro de 3 días de evolución de secreción amarilla espesa en ojo izquierdo, prurito, sensación de cuerpo extraño. Ayer comienza con la misma sintomatología en el ojo derecho. Relata visión borrosa intermitente cuando se acumula abundante secreción. Días previos cursó infección respiratoria alta."
+  },
+  {
+    "numb": 347,
+    "id": 347,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Oftalmología",
+    "TEMA": "Agudeza visual, Snellen y ambliopía",
+    "question": "Superado completamente este cuadro, el paciente concurre a control de salud y usted le realiza el control de agudeza visual.<br>¿A qué distancia de los optotipos de la cartilla de Snellen debe situarse el paciente?",
+    "options": [
+      "a. 30 cm",
+      "b. 5 mts",
+      "c. 2 mts",
+      "d. 3 mts"
+    ],
+    "answer": [
+      "b. 5 mts"
+    ],
+    "comment": "La cartilla estándar de Snellen para evaluar agudeza visual lejana se utiliza habitualmente a 5 o 6 metros (20 pies), según la escala de la cartilla disponible en consultorio.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 1: Paciente de 20 años, antecedentes personales (AP) de atopía. Consulta por cuadro de 3 días de evolución de secreción amarilla espesa en ojo izquierdo, prurito, sensación de cuerpo extraño. Ayer comienza con la misma sintomatología en el ojo derecho. Relata visión borrosa intermitente cuando se acumula abundante secreción. Días previos cursó infección respiratoria alta. Superado completamente este cuadro, el paciente concurre a control de salud y usted le realiza el control de agudeza visual."
+  },
+  {
+    "numb": 348,
+    "id": 348,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Oftalmología",
+    "TEMA": "Agudeza visual, Snellen y ambliopía",
+    "question": "¿Cómo procedemos a la exploración si el paciente usa lentes?",
+    "options": [
+      "a. Se hace con los lentes puestos",
+      "b. Se acerca a la mitad de distancia",
+      "c. Se debe quitar los lentes",
+      "d. Debe hacerlo el técnico en oftalmología"
+    ],
+    "answer": [
+      "a. Se hace con los lentes puestos"
+    ],
+    "comment": "Si la persona utiliza corrección óptica habitual para lejos, la agudeza visual debe explorarse primero con sus lentes puestos para valorar la visión corregida funcional.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 1: Paciente de 20 años, antecedentes personales (AP) de atopía. Consulta por cuadro de 3 días de evolución de secreción amarilla espesa en ojo izquierdo, prurito, sensación de cuerpo extraño. Ayer comienza con la misma sintomatología en el ojo derecho. Relata visión borrosa intermitente cuando se acumula abundante secreción. Días previos cursó infección respiratoria alta. Superado completamente este cuadro, el paciente concurre a control de salud y usted le realiza el control de agudeza visual."
+  },
+  {
+    "numb": 349,
+    "id": 349,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Dermatología",
+    "TEMA": "Herpes zóster",
+    "question": "Viñeta 2: Paciente sexo femenino, 80 años. AP: HTA en tratamiento con telmisartán, fibrilación auricular crónica, anticoagulada con rivaroxabán. MC: Comienza hace 4 días con dolor urente a nivel dorsal izquierdo que aumenta en intensidad progresivamente. Hace 48 hs nota máculas eritematosas donde luego aparecen múltiples vesículas transparentes que se extienden desde el sector dorsal izquierdo hasta la cara lateral de la mama del mismo lado.<br>5. ¿Qué diagnóstico realiza?",
+    "options": [
+      "a. Herpes zóster torácico",
+      "b. Infección bacteriana de piel y partes blandas",
+      "c. Varicela",
+      "d. Herpes simple extenso"
+    ],
+    "answer": [
+      "a. Herpes zóster torácico"
+    ],
+    "comment": "El dolor urente prodrómico seguido de máculas eritematosas y vesículas agrupadas con distribución unilateral que respeta un dermatoma torácico (sin cruzar la línea media) es característico del herpes zóster.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 350,
+    "id": 350,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Dermatología",
+    "TEMA": "Herpes zóster",
+    "question": "¿Qué tratamiento medicamentoso indicaría?",
+    "options": [
+      "a. Aciclovir crema al 5% cada 8 hs por 7 días",
+      "b. Aciclovir 200 mg cada 5 hs por 7 días",
+      "c. Trimetoprim sulfametoxazol 800 mg cada 12 hs por 7 días",
+      "d. Valaciclovir 1 gr cada 8 hs por 7 días"
+    ],
+    "answer": [
+      "d. Valaciclovir 1 gr cada 8 hs por 7 días"
+    ],
+    "comment": "El tratamiento antiviral sistémico de elección en el herpes zóster (idealmente dentro de las primeras 72 horas de aparición de las lesiones) es valaciclovir 1 g v/o cada 8 horas por 7 días (o aciclovir 800 mg 5 veces al día, no 200 mg ni tópico).",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 2: Paciente sexo femenino, 80 años. AP: HTA en tratamiento con telmisartán, fibrilación auricular crónica, anticoagulada con rivaroxabán. MC: Comienza hace 4 días con dolor urente a nivel dorsal izquierdo que aumenta en intensidad progresivamente. Hace 48 hs nota máculas eritematosas donde luego aparecen múltiples vesículas transparentes que se extienden desde el sector dorsal izquierdo hasta la cara lateral de la mama del mismo lado."
+  },
+  {
+    "numb": 351,
+    "id": 351,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Dermatología",
+    "TEMA": "Herpes zóster",
+    "question": "¿Cuál es la complicación más frecuente de esta entidad?",
+    "options": [
+      "a. Neuralgia posherpética",
+      "b. Sobreinfección dérmica",
+      "c. Neuropatía motora",
+      "d. Recidiva"
+    ],
+    "answer": [
+      "a. Neuralgia posherpética"
+    ],
+    "comment": "La neuralgia posherpética (dolor neuropático persistente en el dermatoma afectado luego de resuelto el exantema) es la complicación más frecuente del herpes zóster, especialmente en adultos mayores.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 2: Paciente sexo femenino, 80 años. AP: HTA en tratamiento con telmisartán, fibrilación auricular crónica, anticoagulada con rivaroxabán. MC: Comienza hace 4 días con dolor urente a nivel dorsal izquierdo que aumenta en intensidad progresivamente. Hace 48 hs nota máculas eritematosas donde luego aparecen múltiples vesículas transparentes que se extienden desde el sector dorsal izquierdo hasta la cara lateral de la mama del mismo lado."
+  },
+  {
+    "numb": 352,
+    "id": 352,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Dermatología",
+    "TEMA": "Herpes zóster",
+    "question": "¿Qué factores de riesgo presenta esta paciente para presentar esta complicación?",
+    "options": [
+      "a. Retraso en el comienzo del tratamiento",
+      "b. Edad avanzada",
+      "c. Localización torácica",
+      "d. Uso de anticoagulantes orales"
+    ],
+    "answer": [
+      "b. Edad avanzada"
+    ],
+    "comment": "La edad avanzada (80 años) es el principal factor de riesgo para desarrollar neuralgia posherpética tras un episodio de herpes zóster.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 2: Paciente sexo femenino, 80 años. AP: HTA en tratamiento con telmisartán, fibrilación auricular crónica, anticoagulada con rivaroxabán. MC: Comienza hace 4 días con dolor urente a nivel dorsal izquierdo que aumenta en intensidad progresivamente. Hace 48 hs nota máculas eritematosas donde luego aparecen múltiples vesículas transparentes que se extienden desde el sector dorsal izquierdo hasta la cara lateral de la mama del mismo lado."
+  },
+  {
+    "numb": 353,
+    "id": 353,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Cardiovascular",
+    "TEMA": "Patología arterial periférica",
+    "question": "Viñeta 3: Paciente sexo femenino, 66 años, hace limpiezas. Vive con su esposo. AP: HTA desde los 40 años, tratamiento con enalapril 40 mg día que toma en forma irregular, tabaquista 15 cigarrillos al día desde la juventud en etapa precontemplativa. Último perfil lipídico: LDL 110, TG 186, HDL 45. MC: Dolor en pantorrillas tipo calambre que mejora con el reposo, mayor a derecha. Aparece aproximadamente a los 200 metros de marcha de varios meses de evolución. Al examen: buen estado general. PA 140/90 mmHg, IMC 28. MMII: sin edema de MMII. Pulso pedio ausente a derecha, pulso presente fino a izquierda.<br>9. Con respecto al valor objetivo de LDL en esta paciente señale la opción correcta:",
+    "options": [
+      "a. 55 mg/dl",
+      "b. 75 mg/dl",
+      "c. 100 mg/dl",
+      "d. 130 mg/dl"
+    ],
+    "answer": [
+      "a. 55 mg/dl"
+    ],
+    "comment": "La paciente presenta enfermedad arterial periférica sintomática (claudicación intermitente y pulso pedio ausente), lo que la clasifica en riesgo cardiovascular muy alto, con objetivo de LDL < 55 mg/dl (y reducción ≥50% respecto al basal).",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 354,
+    "id": 354,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Cardiovascular",
+    "TEMA": "Patología arterial periférica",
+    "question": "Con respecto al uso de estatinas en esta paciente, marque la opción correcta:",
+    "options": [
+      "a. No tiene indicación",
+      "b. Debe usar de baja intensidad",
+      "c. Debe usar de alta intensidad",
+      "d. Se indicaría hasta lograr objetivo de LDL"
+    ],
+    "answer": [
+      "c. Debe usar de alta intensidad"
+    ],
+    "comment": "En pacientes con enfermedad cardiovascular aterosclerótica establecida (como la arteriopatía periférica sintomática) está indicada la terapia crónica con estatinas de alta intensidad.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 3: Paciente sexo femenino, 66 años, hace limpiezas. Vive con su esposo. AP: HTA desde los 40 años, tratamiento con enalapril 40 mg día que toma en forma irregular, tabaquista 15 cigarrillos al día desde la juventud en etapa precontemplativa. Último perfil lipídico: LDL 110, TG 186, HDL 45. MC: Dolor en pantorrillas tipo calambre que mejora con el reposo, mayor a derecha. Aparece aproximadamente a los 200 metros de marcha de varios meses de evolución. Al examen: buen estado general. PA 140/90 mmHg, IMC 28. MMII: sin edema de MMII. Pulso pedio ausente a derecha, pulso presente fino a izquierda."
+  },
+  {
+    "numb": 355,
+    "id": 355,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Cardiovascular",
+    "TEMA": "Patología arterial periférica",
+    "question": "¿Qué recomendación haría con respecto a la actividad física?",
+    "options": [
+      "a. Evitar caminatas",
+      "b. Caminar hasta el umbral del dolor",
+      "c. Caminata 500 mts por día",
+      "d. Caminar 100 mts más allá del umbral del dolor"
+    ],
+    "answer": [
+      "b. Caminar hasta el umbral del dolor"
+    ],
+    "comment": "En la claudicación intermitente se recomienda ejercicio físico estructurado (caminatas frecuentes) llegando hasta el umbral del dolor o molestia moderada, reposar hasta que ceda y reanudar la marcha.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 3: Paciente sexo femenino, 66 años, hace limpiezas. Vive con su esposo. AP: HTA desde los 40 años, tratamiento con enalapril 40 mg día que toma en forma irregular, tabaquista 15 cigarrillos al día desde la juventud en etapa precontemplativa. Último perfil lipídico: LDL 110, TG 186, HDL 45. MC: Dolor en pantorrillas tipo calambre que mejora con el reposo, mayor a derecha. Aparece aproximadamente a los 200 metros de marcha de varios meses de evolución. Al examen: buen estado general. PA 140/90 mmHg, IMC 28. MMII: sin edema de MMII. Pulso pedio ausente a derecha, pulso presente fino a izquierda."
+  },
+  {
+    "numb": 356,
+    "id": 356,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Cardiovascular",
+    "TEMA": "Patología arterial periférica",
+    "question": "Con respecto a la antiagregación plaquetaria, ¿qué consideraciones haría en esta paciente?",
+    "options": [
+      "a. Ácido acetilsalicílico 100 mg",
+      "b. No tiene indicación",
+      "c. Clopidogrel 150 mg",
+      "d. Ácido acetilsalicílico 325 mg"
+    ],
+    "answer": [
+      "a. Ácido acetilsalicílico 100 mg"
+    ],
+    "comment": "La enfermedad arterial periférica sintomática tiene indicación de antiagregación plaquetaria simple crónica con ácido acetilsalicílico 75–100 mg/día (o clopidogrel 75 mg/día) para reducir eventos cardiovasculares mayores.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 3: Paciente sexo femenino, 66 años, hace limpiezas. Vive con su esposo. AP: HTA desde los 40 años, tratamiento con enalapril 40 mg día que toma en forma irregular, tabaquista 15 cigarrillos al día desde la juventud en etapa precontemplativa. Último perfil lipídico: LDL 110, TG 186, HDL 45. MC: Dolor en pantorrillas tipo calambre que mejora con el reposo, mayor a derecha. Aparece aproximadamente a los 200 metros de marcha de varios meses de evolución. Al examen: buen estado general. PA 140/90 mmHg, IMC 28. MMII: sin edema de MMII. Pulso pedio ausente a derecha, pulso presente fino a izquierda."
+  },
+  {
+    "numb": 357,
+    "id": 357,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Cardiovascular",
+    "TEMA": "Patología arterial periférica",
+    "question": "¿Cuál es la causa de muerte más frecuente en personas con arteriopatía periférica sintomática?",
+    "options": [
+      "a. Gangrena",
+      "b. Complicaciones post amputación",
+      "c. Infección generalizada",
+      "d. Enfermedad cardiovascular"
+    ],
+    "answer": [
+      "d. Enfermedad cardiovascular"
+    ],
+    "comment": "La arteriopatía periférica es un marcador de aterosclerosis sistémica; la principal causa de morbimortalidad en estos pacientes son los eventos cardiovasculares (cardiopatía isquémica y ACV).",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 3: Paciente sexo femenino, 66 años, hace limpiezas. Vive con su esposo. AP: HTA desde los 40 años, tratamiento con enalapril 40 mg día que toma en forma irregular, tabaquista 15 cigarrillos al día desde la juventud en etapa precontemplativa. Último perfil lipídico: LDL 110, TG 186, HDL 45. MC: Dolor en pantorrillas tipo calambre que mejora con el reposo, mayor a derecha. Aparece aproximadamente a los 200 metros de marcha de varios meses de evolución. Al examen: buen estado general. PA 140/90 mmHg, IMC 28. MMII: sin edema de MMII. Pulso pedio ausente a derecha, pulso presente fino a izquierda."
+  },
+  {
+    "numb": 358,
+    "id": 358,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Cardiovascular",
+    "TEMA": "Insuficiencia venosa crónica",
+    "question": "Viñeta 4: Paciente masculino de 60 años, mozo desde hace más de 30 años. Motivo de consulta: Refiere un cuadro de varios meses de evolución caracterizado por sensación de pesadez, tensión muscular y dolor sordo en ambas piernas, los cuales se intensifican progresivamente hacia el final del día tras jornadas de bipedestación prolongada. Asocia edema vespertino en la región perimaleolar que mejora tras el reposo nocturno, y calambres musculares nocturnos ocasionales en las pantorrillas. Examen físico: Se evidencian trayectos venosos varicosos dilatados y tortuosos en el territorio de la vena safena interna bilateralmente. Edema perimaleolar bilateral y áreas de hiperpigmentación supramaleolar en el tercio distal de la pierna izquierda. Pulsos arteriales distales (pedios y tibiales posteriores) conservados, simétricos y de buena amplitud en ambos MMII.<br>14. ¿Cuál es la prueba complementaria de elección para evaluar la patología de este paciente?",
+    "options": [
+      "a. Flebografía ascendente de miembros inferiores",
+      "b. Eco-Doppler venoso de miembros inferiores",
+      "c. Tomografía computarizada con contraste venoso",
+      "d. Eco-Doppler arterial de miembros inferiores"
+    ],
+    "answer": [
+      "b. Eco-Doppler venoso de miembros inferiores"
+    ],
+    "comment": "Ante clínica típica de insuficiencia venosa crónica (pesadez vespertina, várices, edema perimaleolar e hiperpigmentación con pulsos arteriales conservados), el eco-Doppler venoso de MMII es el estudio de elección.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 359,
+    "id": 359,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Cardiovascular",
+    "TEMA": "Insuficiencia venosa crónica",
+    "question": "¿Cuál de las siguientes intervenciones constituye el pilar fundamental del tratamiento conservador de la insuficiencia venosa crónica?",
+    "options": [
+      "a. Reposo absoluto en cama sin movilización de tobillos",
+      "b. Terapia de compresión elástica graduada",
+      "c. Administración de flebotónicos por vía oral de forma profiláctica",
+      "d. Aplicación de calor local en piernas durante el reposo"
+    ],
+    "answer": [
+      "b. Terapia de compresión elástica graduada"
+    ],
+    "comment": "La terapia de compresión elástica graduada (junto con medidas higiénico-posturales como elevación de miembros, ejercicio de bomba muscular y evitar bipedestación prolongada) es el pilar del manejo conservador.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 4: Paciente masculino de 60 años, mozo desde hace más de 30 años. Motivo de consulta: Refiere un cuadro de varios meses de evolución caracterizado por sensación de pesadez, tensión muscular y dolor sordo en ambas piernas, los cuales se intensifican progresivamente hacia el final del día tras jornadas de bipedestación prolongada. Asocia edema vespertino en la región perimaleolar que mejora tras el reposo nocturno, y calambres musculares nocturnos ocasionales en las pantorrillas. Examen físico: Se evidencian trayectos venosos varicosos dilatados y tortuosos en el territorio de la vena safena interna bilateralmente. Edema perimaleolar bilateral y áreas de hiperpigmentación supramaleolar en el tercio distal de la pierna izquierda. Pulsos arteriales distales (pedios y tibiales posteriores) conservados, simétricos y de buena amplitud en ambos MMII."
+  },
+  {
+    "numb": 360,
+    "id": 360,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Endocrino y Metabólico",
+    "TEMA": "Distiroidismos (hipo e hipertiroidismo)",
+    "question": "Viñeta 5: Mujer de 45 años procedente de Montevideo, casada, vive con esposo e hijos de 8 y 15 años, de profesión empresaria. MC: Concurre a consulta para control con paraclínica. Usuaria refiere que hace 3 meses comenzó con episodios de ansiedad y dificultad para conciliar el sueño. Le cuesta concentrarse en las tareas que realiza, se siente con ánimo bajo, a veces astenia y le cuesta recordar nombres de personas que conoce últimamente. De la paraclínica a destacar: TSH de 7,2 uU/ml y T4 libre: 0,5 ng/dl. (Rango normal TSH: 0,5 a 5 uU/ml y T4 libre: 0,89 - 1,76 ng/dl).<br>16. Con respecto al diagnóstico clínico:",
+    "options": [
+      "a. Hipotiroidismo subclínico",
+      "b. Hipotiroidismo",
+      "c. Hipertiroidismo",
+      "d. Hipertiroidismo subclínico"
+    ],
+    "answer": [
+      "b. Hipotiroidismo"
+    ],
+    "comment": "Presenta TSH elevada (7,2 uU/ml) acompañada de T4 libre descendida (0,5 ng/dl; VN 0,89–1,76), lo que define un hipotiroidismo primario clínico (manifiesto).",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 361,
+    "id": 361,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Endocrino y Metabólico",
+    "TEMA": "Distiroidismos (hipo e hipertiroidismo)",
+    "question": "¿Qué tratamiento medicamentoso indicaría?",
+    "options": [
+      "a. Levotiroxina 50 mcg/día",
+      "b. Metimazol 5 mg/día",
+      "c. Levotiroxina 50 mcg/día y clonazepam 2 mg en la noche",
+      "d. Metimazol 5 mg/día y alprazolam 1 mg si ansiedad"
+    ],
+    "answer": [
+      "a. Levotiroxina 50 mcg/día"
+    ],
+    "comment": "El tratamiento de elección del hipotiroidismo es la reposición hormonal con levotiroxina oral en dosis inicial individualizada (50 mcg/día en adulto joven/mediana edad sin cardiopatía), tomada en ayunas.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 5: Mujer de 45 años procedente de Montevideo, casada, vive con esposo e hijos de 8 y 15 años, de profesión empresaria. MC: Concurre a consulta para control con paraclínica. Usuaria refiere que hace 3 meses comenzó con episodios de ansiedad y dificultad para conciliar el sueño. Le cuesta concentrarse en las tareas que realiza, se siente con ánimo bajo, a veces astenia y le cuesta recordar nombres de personas que conoce últimamente. De la paraclínica a destacar: TSH de 7,2 uU/ml y T4 libre: 0,5 ng/dl. (Rango normal TSH: 0,5 a 5 uU/ml y T4 libre: 0,89 - 1,76 ng/dl)."
+  },
+  {
+    "numb": 362,
+    "id": 362,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Endocrino y Metabólico",
+    "TEMA": "Distiroidismos (hipo e hipertiroidismo)",
+    "question": "¿Cuál es el estudio de elección para el seguimiento?",
+    "options": [
+      "a. T4 al mes",
+      "b. TSH a los 2 meses",
+      "c. TSH al mes",
+      "d. T4 y T3 al mes"
+    ],
+    "answer": [
+      "c. TSH al mes"
+    ],
+    "comment": "El seguimiento bioquímico del hipotiroidismo primario en tratamiento sustitutivo se realiza con dosificación de TSH (aquí indicada al mes/4–6 semanas según el control inicial).",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 5: Mujer de 45 años procedente de Montevideo, casada, vive con esposo e hijos de 8 y 15 años, de profesión empresaria. MC: Concurre a consulta para control con paraclínica. Usuaria refiere que hace 3 meses comenzó con episodios de ansiedad y dificultad para conciliar el sueño. Le cuesta concentrarse en las tareas que realiza, se siente con ánimo bajo, a veces astenia y le cuesta recordar nombres de personas que conoce últimamente. De la paraclínica a destacar: TSH de 7,2 uU/ml y T4 libre: 0,5 ng/dl. (Rango normal TSH: 0,5 a 5 uU/ml y T4 libre: 0,89 - 1,76 ng/dl)."
+  },
+  {
+    "numb": 363,
+    "id": 363,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Renal y Urológico",
+    "TEMA": "Infección del tracto urinario (Cistitis y pielonefritis)",
+    "question": "Viñeta 6: Hombre de 55 años que consulta por cuadro de 48h caracterizado por dolor al orinar y fiebre de hasta 38 °C que desciende con antitérmicos. Niega vómitos, niega dolor abdominal. AP: niega antecedentes urológicos. Niega hospitalizaciones recientes. Niega ETS.<br>19. ¿Cuál es su diagnóstico clínico presuntivo?",
+    "options": [
+      "a. Infección urinaria baja",
+      "b. Uretritis aguda",
+      "c. Infección urinaria complicada",
+      "d. Infección urinaria con compromiso sistémico"
+    ],
+    "answer": [
+      "c. Infección urinaria complicada"
+    ],
+    "comment": "Toda infección del tracto urinario en el hombre, y más aún cuando se presenta con fiebre, se considera una infección urinaria complicada y obliga a estudiar compromiso parenquimatoso/prostático y factores anatómicos o obstructivos.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 364,
+    "id": 364,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Renal y Urológico",
+    "TEMA": "Infección del tracto urinario (Cistitis y pielonefritis)",
+    "question": "¿Qué elemento de la semiología es importante para el diagnóstico?",
+    "options": [
+      "a. Palpación testicular",
+      "b. Tacto rectal",
+      "c. Ausencia de dolor abdominal",
+      "d. Tiempo de evolución del cuadro"
+    ],
+    "answer": [
+      "b. Tacto rectal"
+    ],
+    "comment": "En un varón con disuria y fiebre es fundamental valorar la próstata mediante tacto rectal (suave, evitando masaje prostático vigoroso si se sospecha prostatitis aguda) y evaluar el volumen/dolor prostático.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 6: Hombre de 55 años que consulta por cuadro de 48h caracterizado por dolor al orinar y fiebre de hasta 38 °C que desciende con antitérmicos. Niega vómitos, niega dolor abdominal. AP: niega antecedentes urológicos. Niega hospitalizaciones recientes. Niega ETS."
+  },
+  {
+    "numb": 365,
+    "id": 365,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Renal y Urológico",
+    "TEMA": "Infección del tracto urinario (Cistitis y pielonefritis)",
+    "question": "¿Cuál es la paraclínica que solicitaría?",
+    "options": [
+      "a. Tirilla de orina, urocultivo, función renal y hemograma",
+      "b. Urocultivo, hemograma, función renal e ionograma",
+      "c. Hemograma, PSA, función renal y urocultivo",
+      "d. PSA, hemograma, función renal y tirilla de orina"
+    ],
+    "answer": [
+      "a. Tirilla de orina, urocultivo, función renal y hemograma"
+    ],
+    "comment": "En una ITU complicada febril se debe solicitar examen/tirilla de orina y urocultivo previo al inicio antibiótico, junto con hemograma y función renal para valorar repercusión infecciosa y renal.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 6: Hombre de 55 años que consulta por cuadro de 48h caracterizado por dolor al orinar y fiebre de hasta 38 °C que desciende con antitérmicos. Niega vómitos, niega dolor abdominal. AP: niega antecedentes urológicos. Niega hospitalizaciones recientes. Niega ETS."
+  },
+  {
+    "numb": 366,
+    "id": 366,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Renal y Urológico",
+    "TEMA": "Infección del tracto urinario (Cistitis y pielonefritis)",
+    "question": "¿Qué tratamiento con antibioticoterapia indicaría?",
+    "options": [
+      "a. Ceftriaxona 1 g i/m dosis carga y nitrofurantoína 100 mg cada 6h v/o por 5 días",
+      "b. Ciprofloxacina 1 g v/o dosis carga y nitrofurantoína 100 mg cada 6h v/o por 5 días",
+      "c. Ceftriaxona 1 g i/m dosis carga y ciprofloxacina 500 mg cada 12h v/o por 7 días",
+      "d. Fosfomicina 3 g dosis carga y ciprofloxacina 500 mg cada 12h v/o por 7 días"
+    ],
+    "answer": [
+      "c. Ceftriaxona 1 g i/m dosis carga y ciprofloxacina 500 mg cada 12h v/o por 7 días"
+    ],
+    "comment": "En ITU febril/complicada con manejo ambulatorio no debe usarse nitrofurantoína ni fosfomicina (no alcanzan niveles tisulares adecuados). Se indica dosis carga parenteral (ceftriaxona 1 g i/m) seguida de antibiótico con buena penetración parenquimatosa como ciprofloxacina 500 mg cada 12h.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 6: Hombre de 55 años que consulta por cuadro de 48h caracterizado por dolor al orinar y fiebre de hasta 38 °C que desciende con antitérmicos. Niega vómitos, niega dolor abdominal. AP: niega antecedentes urológicos. Niega hospitalizaciones recientes. Niega ETS."
+  },
+  {
+    "numb": 367,
+    "id": 367,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Hematológico",
+    "TEMA": "Anemias y anemia ferropénica",
+    "question": "Viñeta 7: Mujer de 40 años que consulta por astenia, adinamia, palpitaciones de 2 meses de evolución; hace 1 mes presenta sensación de mareos y disnea a grandes esfuerzos. Refiere ciclos menstruales irregulares con hipermenorrea. Niega otra sintomatología en general. Viene a control con hemograma.<br>23. ¿Cuáles serían los hallazgos esperados en el hemograma?",
+    "options": [
+      "a. Amplitud de distribución eritrocitaria disminuida",
+      "b. Volumen corpuscular medio aumentado",
+      "c. Hemoglobina menor a 12 g/dl",
+      "d. Hemoglobina corpuscular media aumentada"
+    ],
+    "answer": [
+      "c. Hemoglobina menor a 12 g/dl"
+    ],
+    "comment": "En una mujer en edad fértil con síndrome anémico e hipermenorrea se espera anemia ferropénica: hemoglobina < 12 g/dl (criterio OMS en mujer no embarazada), con VCM y HCM disminuidos (microcítica hipocrómica) y ADE aumentada.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 368,
+    "id": 368,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Hematológico",
+    "TEMA": "Anemias y anemia ferropénica",
+    "question": "¿Cuál sería el tratamiento medicamentoso?",
+    "options": [
+      "a. Ácido fólico 5 mg/día por 4 meses",
+      "b. Sulfato ferroso 65 mg/día de hierro elemental",
+      "c. Ácido fólico 10 mg/día por 4 meses",
+      "d. Sulfato ferroso 300 mg/día de hierro elemental"
+    ],
+    "answer": [
+      "b. Sulfato ferroso 65 mg/día de hierro elemental"
+    ],
+    "comment": "La reposición con hierro elemental en dosis moderadas (como 65 mg/día de hierro elemental, equivalente a un comprimido habitual de sulfato ferroso ~300-325 mg de sal) mejora la tolerancia digestiva y la absorción frente a dosis altas.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 7: Mujer de 40 años que consulta por astenia, adinamia, palpitaciones de 2 meses de evolución; hace 1 mes presenta sensación de mareos y disnea a grandes esfuerzos. Refiere ciclos menstruales irregulares con hipermenorrea. Niega otra sintomatología en general. Viene a control con hemograma."
+  },
+  {
+    "numb": 369,
+    "id": 369,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Osteoarticular",
+    "TEMA": "Hombro doloroso y capsulitis adhesiva",
+    "question": "Viñeta 8: Hombre, 58 años, obrero de la construcción, consulta por cuadro que comienza hace algunos meses caracterizado por presentar dolor a nivel de hombro derecho, que le limita en algunas actividades de su trabajo como colocar las hiladas de bloques o ladrillos por encima de la cabeza, o hacer revoque con los brazos en alto. Hay días en que se le dificulta lavarse la cabeza. El dolor apareció en forma insidiosa, EVA 5/10 al realizar las actividades mencionadas, localizado principalmente en fosa supraespinosa y brazo que por momentos irradia hasta el codo. En los últimos días no puede dormir sobre el lado derecho de su cuerpo por el aumento del dolor. Al examen físico en hombro derecho: dolor a la palpación de espacio subacromial, leve dolor a la movilización activa, arco doloroso. No hay rubor ni edema local. Resto sin particularidades.<br>25. ¿Cuál es el diagnóstico clínico presuntivo en este paciente?",
+    "options": [
+      "a. Tendinopatía bicipital",
+      "b. Tendinosis del supraespinoso",
+      "c. Bursitis subacromial derecha",
+      "d. Tendinosis del infraespinoso"
+    ],
+    "answer": [
+      "b. Tendinosis del supraespinoso"
+    ],
+    "comment": "El dolor insidioso en fosa supraespinosa irradiado a brazo, desencadenado al elevar brazos por encima de la cabeza y al acostarse sobre ese lado, con arco doloroso y dolor subacromial sin signos fluxivos, es típico de tendinosis del supraespinoso.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 370,
+    "id": 370,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Osteoarticular",
+    "TEMA": "Hombro doloroso y capsulitis adhesiva",
+    "question": "¿Cuál es la maniobra semiológica que ayuda al diagnóstico?",
+    "options": [
+      "a. Test de Yocum",
+      "b. Test de Hawkins",
+      "c. Test de Jobe",
+      "d. Test de Neer"
+    ],
+    "answer": [
+      "c. Test de Jobe"
+    ],
+    "comment": "El test de Jobe («lata vacía») evalúa específicamente al tendón del músculo supraespinoso (abducción a 90°, anteversión 30° y rotación interna contra resistencia).",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 8: Hombre, 58 años, obrero de la construcción, consulta por cuadro que comienza hace algunos meses caracterizado por presentar dolor a nivel de hombro derecho, que le limita en algunas actividades de su trabajo como colocar las hiladas de bloques o ladrillos por encima de la cabeza, o hacer revoque con los brazos en alto. Hay días en que se le dificulta lavarse la cabeza. El dolor apareció en forma insidiosa, EVA 5/10 al realizar las actividades mencionadas, localizado principalmente en fosa supraespinosa y brazo que por momentos irradia hasta el codo. En los últimos días no puede dormir sobre el lado derecho de su cuerpo por el aumento del dolor. Al examen físico en hombro derecho: dolor a la palpación de espacio subacromial, leve dolor a la movilización activa, arco doloroso. No hay rubor ni edema local. Resto sin particularidades."
+  },
+  {
+    "numb": 371,
+    "id": 371,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Osteoarticular",
+    "TEMA": "Hombro doloroso y capsulitis adhesiva",
+    "question": "¿Qué tratamiento no farmacológico indicaría?",
+    "options": [
+      "a. Movimientos excéntricos y movilidad pasiva",
+      "b. Inmovilizar articulación y calor local",
+      "c. Ejercicios de fortalecimiento o isométricos",
+      "d. Inmovilizar articulación y frío local"
+    ],
+    "answer": [
+      "a. Movimientos excéntricos y movilidad pasiva"
+    ],
+    "comment": "En la tendinopatía del manguito rotador debe evitarse la inmovilización prolongada (predispone a rigidez/capsulitis); la rehabilitación kinésica con movilidad pasiva y ejercicios excéntricos progresivos es el abordaje recomendado.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 8: Hombre, 58 años, obrero de la construcción, consulta por cuadro que comienza hace algunos meses caracterizado por presentar dolor a nivel de hombro derecho, que le limita en algunas actividades de su trabajo como colocar las hiladas de bloques o ladrillos por encima de la cabeza, o hacer revoque con los brazos en alto. Hay días en que se le dificulta lavarse la cabeza. El dolor apareció en forma insidiosa, EVA 5/10 al realizar las actividades mencionadas, localizado principalmente en fosa supraespinosa y brazo que por momentos irradia hasta el codo. En los últimos días no puede dormir sobre el lado derecho de su cuerpo por el aumento del dolor. Al examen físico en hombro derecho: dolor a la palpación de espacio subacromial, leve dolor a la movilización activa, arco doloroso. No hay rubor ni edema local. Resto sin particularidades."
+  },
+  {
+    "numb": 372,
+    "id": 372,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Osteoarticular",
+    "TEMA": "Patología de rodilla y gonartrosis",
+    "question": "Viñeta 9: Mujer de 55 años, policía, que consulta por cuadro de 3 meses de evolución caracterizado por presentar dolor en rodilla izquierda que aparece al movimiento y calma parcialmente con reposo, sin irradiaciones, con aumento en la última semana de la intensidad del dolor, 7/10. Niega traumatismo, niega fiebre, a veces refiere dolores en hombros al trabajar. Al examen físico de rodilla izquierda: discreto edema, no rubor ni calor. Dolor a la palpación de líneas interarticulares. Maniobra del cajón y bostezo sin particularidades. Signo del témpano negativo.<br>28. ¿Cuál es el diagnóstico clínico?",
+    "options": [
+      "a. Lesión de ligamento cruzado anterior",
+      "b. Monoartritis",
+      "c. Artrosis de rodilla",
+      "d. Lesión ligamentaria intraarticular"
+    ],
+    "answer": [
+      "c. Artrosis de rodilla"
+    ],
+    "comment": "Mujer de 55 años con dolor mecánico en rodilla (aparece al movimiento, calma con reposo), dolor en líneas interarticulares, sin fiebre ni signos inflamatorios marcados y maniobras ligamentarias/témpano negativas: cuadro clínico típico de gonartrosis.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 373,
+    "id": 373,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Osteoarticular",
+    "TEMA": "Patología de rodilla y gonartrosis",
+    "question": "¿Cuál es la etiología de este cuadro?",
+    "options": [
+      "a. Factores traumáticos",
+      "b. Primaria o idiopática",
+      "c. Factores congénitos",
+      "d. Factores metabólicos"
+    ],
+    "answer": [
+      "b. Primaria o idiopática"
+    ],
+    "comment": "Al no mediar traumatismo previo ni patología metabólica/congénita evidente y asociar compromiso poliarticular mecánico leve (hombros), corresponde a una artrosis primaria o idiopática.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 9: Mujer de 55 años, policía, que consulta por cuadro de 3 meses de evolución caracterizado por presentar dolor en rodilla izquierda que aparece al movimiento y calma parcialmente con reposo, sin irradiaciones, con aumento en la última semana de la intensidad del dolor, 7/10. Niega traumatismo, niega fiebre, a veces refiere dolores en hombros al trabajar. Al examen físico de rodilla izquierda: discreto edema, no rubor ni calor. Dolor a la palpación de líneas interarticulares. Maniobra del cajón y bostezo sin particularidades. Signo del témpano negativo."
+  },
+  {
+    "numb": 374,
+    "id": 374,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Osteoarticular",
+    "TEMA": "Patología de rodilla y gonartrosis",
+    "question": "En cuanto a la epidemiología de esta patología:",
+    "options": [
+      "a. Es más frecuente en hombres que en mujeres en mayores de 50 años",
+      "b. Se da con mayor frecuencia en afrodescendientes",
+      "c. Causa frecuente de dolor crónico luego de los 50 años",
+      "d. Principal causa de discapacidad en mayores de 65 años"
+    ],
+    "answer": [
+      "d. Principal causa de discapacidad en mayores de 65 años"
+    ],
+    "comment": "La artrosis (especialmente de rodilla y cadera) es más frecuente en mujeres mayores de 50 años y constituye la principal causa de discapacidad musculoesquelética en personas mayores de 65 años.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 9: Mujer de 55 años, policía, que consulta por cuadro de 3 meses de evolución caracterizado por presentar dolor en rodilla izquierda que aparece al movimiento y calma parcialmente con reposo, sin irradiaciones, con aumento en la última semana de la intensidad del dolor, 7/10. Niega traumatismo, niega fiebre, a veces refiere dolores en hombros al trabajar. Al examen físico de rodilla izquierda: discreto edema, no rubor ni calor. Dolor a la palpación de líneas interarticulares. Maniobra del cajón y bostezo sin particularidades. Signo del témpano negativo."
+  },
+  {
+    "numb": 375,
+    "id": 375,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Entrevista motivacional y modelo transteórico",
+    "question": "¿Cuáles son los supuestos básicos del Modelo Transteórico del Cambio de Comportamiento en Salud?",
+    "options": [
+      "a. Las intervenciones se orientan en función del momento en que se encuentra la persona respecto del cambio.",
+      "b. Los cambios comportamentales se dirigen a lograr la abstinencia en consumo de drogas.",
+      "c. La motivación para cambiar es algo que deben tener las personas antes de intervenir.",
+      "d. Las estrategias de intervención se dirigen a anticipar y evitar las recaídas en el consumo."
+    ],
+    "answer": [
+      "a. Las intervenciones se orientan en función del momento en que se encuentra la persona respecto del cambio."
+    ],
+    "comment": "El Modelo Transteórico (Prochaska y DiClemente) concibe el cambio como un proceso por etapas (precontemplación, contemplación, preparación, acción, mantenimiento) y sostiene que las intervenciones deben adaptarse al estadio en que se encuentra cada persona.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 376,
+    "id": 376,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Entrevista motivacional y modelo transteórico",
+    "question": "Según el Modelo Transteórico del Cambio de Comportamiento en Salud, ¿qué intervenciones pueden realizarse para que una persona avance de la etapa de contemplación a la etapa de preparación para la acción?",
+    "options": [
+      "a. Identificar consumos problemáticos.",
+      "b. Ayudar a resolver la ambivalencia.",
+      "c. Mostrar efectos positivos de la abstinencia.",
+      "d. Prevenir las posibles recaídas."
+    ],
+    "answer": [
+      "b. Ayudar a resolver la ambivalencia."
+    ],
+    "comment": "La etapa de contemplación se caracteriza por la ambivalencia entre razones para cambiar y para mantener la conducta; trabajar esa ambivalencia (balance decisional y entrevista motivacional) facilita avanzar hacia la preparación.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 377,
+    "id": 377,
+    "discipline": "Salud Mental",
+    "SISTEMA": null,
+    "TEMA": "Consumo problemático de sustancias",
+    "question": "Un hombre de 35 años consulta por otro motivo y, al interrogario, surge un consumo de alcohol que afecta su trabajo y sus vínculos, aunque él lo minimiza: \"tomo lo normal, como todos\". ¿Cuál considera la intervención más adecuada en el contexto de una consulta de medicina familiar y comunitaria?",
+    "options": [
+      "a. Confrontarlo con las consecuencias hasta que reconozca que tiene un problema.",
+      "b. Explorar sus motivaciones para cambiar y acordar metas posibles.",
+      "c. Plantearle abstinencia total inmediata como condición para iniciar un tratamiento.",
+      "d. Derivar a un servicio especializado en salud mental para iniciar rehabilitación."
+    ],
+    "answer": [
+      "b. Explorar sus motivaciones para cambiar y acordar metas posibles."
+    ],
+    "comment": "La confrontación rígida suele aumentar la resistencia. Desde el enfoque motivacional en el primer nivel de atención se exploran las propias motivaciones del paciente y se acuerdan metas realistas y posibles.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 378,
+    "id": 378,
+    "discipline": "Salud Mental",
+    "SISTEMA": null,
+    "TEMA": "Consumo problemático de sustancias",
+    "question": "¿Cómo se relaciona el uso problemático de sustancias y la dependencia?",
+    "options": [
+      "a. Uso problemático y dependencia son sinónimos.",
+      "b. El uso problemático se define por la dependencia con la sustancia.",
+      "c. Solo puede haber uso problemático con sustancias ilegales.",
+      "d. Puede existir uso problemático sin dependencia."
+    ],
+    "answer": [
+      "d. Puede existir uso problemático sin dependencia."
+    ],
+    "comment": "El uso problemático implica consumo con repercusiones negativas (físicas, psíquicas, laborales, vinculares o legales) independientemente de la frecuencia o de si existe dependencia física o psíquica.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 379,
+    "id": 379,
+    "discipline": "Salud Mental",
+    "SISTEMA": null,
+    "TEMA": "Consumo problemático de sustancias",
+    "question": "Un hombre de 29 años consume alcohol los fines de semana. Niega dificultad para controlar el consumo y síntomas al suspenderlo. El último sábado manejó alcoholizado, tuvo un accidente y su acompañante resultó lesionada. ¿Cómo caracterizaría su modalidad de consumo?",
+    "options": [
+      "a. Dependiente, porque las repercusiones muestran que el consumo se volvió central en su vida.",
+      "b. Habitual, porque el consumo es regular y no presenta síndrome de abstinencia.",
+      "c. Social, porque conducir alcoholizado evidencia que necesita tomar para animarse a realizar ciertas actividades.",
+      "d. Problemático, porque hay consecuencias negativas para la persona y su entorno."
+    ],
+    "answer": [
+      "d. Problemático, porque hay consecuencias negativas para la persona y su entorno."
+    ],
+    "comment": "Aunque no haya pérdida de control ni abstinencia, conducir bajo efectos del alcohol con un siniestro y lesiones a terceros configura claramente un consumo problemático por sus daños concretos a la persona y a su entorno.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 380,
+    "id": 380,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Entrevista motivacional y modelo transteórico",
+    "question": "Viñeta 10: Sergio, de 57 años, es mecánico y propietario de un taller. Vive con su esposa y tiene dos hijos que estudian en Montevideo. Tiene diabetes mellitus tipo 2 de reciente diagnóstico y fuma 20 cigarrillos diarios. Ingresa por lesiones necróticas en dos dedos del pie derecho, en contexto de enfermedad arterial periférica. Al explorar el tabaquismo, Sergio comenta: «Sé que el cigarrillo empeora la circulación y estoy pensando en dejarlo, pero me ayuda a calmarme cuando tengo problemas en el taller. Todavía no he decidido cuándo ni cómo hacerlo».<br>36. Según el modelo de Prochaska y DiClemente, ¿en qué etapa del proceso de cambio se encuentra Sergio respecto al tabaquismo?",
+    "options": [
+      "a. Precontemplación",
+      "b. Contemplación",
+      "c. Preparación",
+      "d. Acción"
+    ],
+    "answer": [
+      "b. Contemplación"
+    ],
+    "comment": "Sergio reconoce el daño del cigarrillo y expresa que está pensando en dejarlo, pero aún percibe beneficios («me ayuda a calmarme») y no decidió cuándo ni cómo hacerlo: típica ambivalencia de la etapa de contemplación.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 381,
+    "id": 381,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Adherencia terapéutica",
+    "question": "En la entrevista refiere: «Los comprimidos los tomo cuando me siento mal; si estoy bien, pienso que no los necesito. Además, algunas veces fui a retirarlos y no había». Sus horarios de alimentación dependen del trabajo.<br>¿Cuál es la intervención más adecuada para favorecer la adherencia después del alta?",
+    "options": [
+      "a. Solicitar a su esposa que supervise las tomas y asuma la organización del tratamiento para reducir las omisiones.",
+      "b. Mantener las indicaciones y pedirle que registre los incumplimientos para determinar si merece simplificar el esquema.",
+      "c. Explorar cómo realiza el tratamiento, comprobar su comprensión y acordar un plan viable que contemple el acceso a la medicación.",
+      "d. Explicar nuevamente las complicaciones de la diabetes y solicitar su compromiso de cumplir las indicaciones establecidas."
+    ],
+    "answer": [
+      "c. Explorar cómo realiza el tratamiento, comprobar su comprensión y acordar un plan viable que contemple el acceso a la medicación."
+    ],
+    "comment": "La adherencia es multidimensional (creencias sobre la enfermedad asintomática, rutinas laborales, barreras de acceso). Explorar su práctica real, verificar comprensión y co-construir un plan adaptado y accesible es la estrategia indicada.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 10: Sergio, de 57 años, es mecánico y propietario de un taller. Vive con su esposa y tiene dos hijos que estudian en Montevideo. Tiene diabetes mellitus tipo 2 de reciente diagnóstico y fuma 20 cigarrillos diarios. Ingresa por lesiones necróticas en dos dedos del pie derecho, en contexto de enfermedad arterial periférica. Al explorar el tabaquismo, Sergio comenta: «Sé que el cigarrillo empeora la circulación y estoy pensando en dejarlo, pero me ayuda a calmarme cuando tengo problemas en el taller. Todavía no he decidido cuándo ni cómo hacerlo»."
+  },
+  {
+    "numb": 382,
+    "id": 382,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Comunicación de malas noticias",
+    "question": "Viñeta 11: José, de 67 años, concurre a la policlínica acompañado por su esposa, Elena. Los estudios solicitados por pérdida de peso e ictericia confirman un cáncer de páncreas avanzado. La Dra. anticipa que esta entrevista requiere privacidad, evitando interrupciones en el consultorio. José desea que Elena permanezca y comenta: «Me dijeron que podía ser una obstrucción; espero que puedan operarme».<br>38. Según el protocolo EPICEE, ¿cuál es la intervención más adecuada antes de comunicar los resultados?",
+    "options": [
+      "a. Explicar el diagnóstico y las alternativas terapéuticas, y después preguntarle cuánto deseaba conocer.",
+      "b. Preguntarle qué entiende de su situación y cuánto desea conocer sobre los resultados de los estudios.",
+      "c. Preguntarle a Elena cuánto cree que José puede tolerar y adaptar la información a su recomendación.",
+      "d. Confirmar que espera una operación y centrar la información en las opciones de tratamiento disponibles."
+    ],
+    "answer": [
+      "b. Preguntarle qué entiende de su situación y cuánto desea conocer sobre los resultados de los estudios."
+    ],
+    "comment": "En el protocolo EPICEE (Entorno, Percepción, Invitación, Conocimiento, Empatía, Estrategia), tras asegurar el entorno (P), antes de dar la información (C) se explora la percepción del paciente sobre su situación y se le invita a expresar cuánto desea saber.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 383,
+    "id": 383,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Cuidados espirituales y duelo",
+    "question": "(Continuación de viñeta) José falleció ocho meses después. A los cuatro meses del fallecimiento, Elena, de 68 años, consulta en la misma policlínica por insomnio y cansancio. Refiere tristeza y añoranza, especialmente al regresar a su casa. Mantiene su higiene, realiza las compras y comparte algunas comidas con sus hijos, durante las cuales puede disfrutar de sus nietos. Expresa: «A veces me río con ellos y después me siento culpable». Niega deseos de morir y consumo de psicofármacos.<br>¿Cuál es la interpretación clínica más adecuada con la información disponible?",
+    "options": [
+      "a. La persistencia de tristeza e insomnio a los cuatro meses permite establecer un episodio depresivo mayor.",
+      "b. La culpa por disfrutar con sus nietos indica una dificultad patológica para aceptar la muerte de su esposo.",
+      "c. Las manifestaciones son compatibles con un duelo esperable; corresponde valorar su evolución y repercusión funcional.",
+      "d. La conservación de actividades cotidianas permite descartar complicaciones y prescindir del seguimiento."
+    ],
+    "answer": [
+      "c. Las manifestaciones son compatibles con un duelo esperable; corresponde valorar su evolución y repercusión funcional."
+    ],
+    "comment": "A los 4 meses de la pérdida, las oleadas de tristeza, añoranza, insomnio leve o culpa transitoria coexisten con capacidad de disfrute y funcionamiento conservado, siendo compatibles con un duelo normal que requiere acompañamiento y seguimiento.",
+    "infoQuesto": "2do Parcial 14/11/2026",
+    "vignetteContext": "Viñeta 11: José, de 67 años, concurre a la policlínica acompañado por su esposa, Elena. Los estudios solicitados por pérdida de peso e ictericia confirman un cáncer de páncreas avanzado. La Dra. anticipa que esta entrevista requiere privacidad, evitando interrupciones en el consultorio. José desea que Elena permanezca y comenta: «Me dijeron que podía ser una obstrucción; espero que puedan operarme»."
+  },
+  {
+    "numb": 384,
+    "id": 384,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Profesionalismo y evaluación por competencias",
+    "question": "Evaluar a un estudiante a la hora de conducir una entrevista clínica que integre razonamiento, comunicación y profesionalismo. ¿Cuál de las siguientes estrategias se ajusta al enfoque de evaluación por competencias que usamos en educación superior?",
+    "options": [
+      "a. Acreditar su desempeño mediante una prueba escrita sobre los pasos de la entrevista clínica.",
+      "b. Utilizar su autoevaluación como evidencia suficiente de que puede conducir adecuadamente la entrevista.",
+      "c. Calificar la exactitud del diagnóstico como indicador suficiente de las tres dimensiones.",
+      "d. Observar su desempeño en un encuentro clínico y valorarlo mediante criterios explícitos que integren esas dimensiones."
+    ],
+    "answer": [
+      "d. Observar su desempeño en un encuentro clínico y valorarlo mediante criterios explícitos que integren esas dimensiones."
+    ],
+    "comment": "La evaluación por competencias clínicas requiere observar el desempeño real o simulado («muestra cómo / hace» en la pirámide de Miller) utilizando rúbricas o criterios explícitos que integren conocimientos, habilidades comunicacionales y profesionalismo.",
+    "infoQuesto": "2do Parcial 14/11/2026"
+  },
+  {
+    "numb": 385,
+    "id": 385,
+    "discipline": "Salud Mental",
+    "SISTEMA": null,
+    "TEMA": "Familia y configuraciones familiares",
+    "question": "Viñeta 1: Ana, 42 años. MC: Angustia. Concurre a consulta con su médica de referencia. Refiere insomnio, ansiedad y angustia frente al diagnóstico de diabetes tipo 1 de su hijo Mateo, de 14 años. Desde entonces, el hogar atraviesa un período de alta tensión. Ana ha asumido de manera unilateral el cuidado, la administración de insulina y las restricciones alimentarias de Mateo, adoptando una postura de control estricto, siguiendo las recomendaciones médicas que le han realizado a Mateo. Carlos, su esposo y padre de Mateo, se muestra distante, evita hablar del diagnóstico y, cuando surgen discusiones entre Ana y Mateo por las pautas nutricionales, desautoriza abiertamente a Ana frente al adolescente para evitar conflictos con su hijo. A su vez, el espacio que la pareja dedicaba a su vida afectiva se ha visto drásticamente reducido, no solo por las demandas del debut diabético de Mateo, sino porque la madre de Ana (73 años), quien vive a pocas cuadras, ha comenzado a presentar fallas de memoria recientes, requiriendo supervisión constante por parte de la pareja. Ana y Carlos tienen además una hija, Lucía de 9 años.<br>Atendiendo a la composición familiar y los datos del Instituto Nacional de Estadística (INE) de Uruguay, ¿cómo se clasifica el hogar de Ana según tipología en los hogares?",
+    "options": [
+      "a. Hogar Extendido",
+      "b. Hogar Biparental con hijos",
+      "c. Hogar Compuesto",
+      "d. Hogar Monoparental"
+    ],
+    "answer": [
+      "b. Hogar Biparental con hijos"
+    ],
+    "comment": "En el hogar conviven ambos cónyuges (Ana y Carlos) junto con sus hijos (Mateo y Lucía). La madre de Ana vive en otra vivienda («a pocas cuadras»), por lo que no integra el hogar censal y la tipología corresponde a hogar biparental con hijos.",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 386,
+    "id": 386,
+    "discipline": "Salud Mental",
+    "SISTEMA": null,
+    "TEMA": "Familia y configuraciones familiares",
+    "question": "De acuerdo con el modelo del Ciclo Vital Familiar de Carter y McGoldrick, ¿en qué etapa se encuentra la familia de Ana y cuál es la tarea de desarrollo primaria que deben resolver en este período?",
+    "options": [
+      "a. Familia con adolescentes: Flexibilización de los límites intergeneracionales para dar cabida a la autonomía de Mateo y redefinición de las fronteras del sistema frente al cuidado de la madre de Ana.",
+      "b. Familia con niños pequeños: Renegociación del sistema marital para dar espacio al cuidado y crianza de Lucía, asumiendo los roles parentales iniciales.",
+      "c. Aceptación de la inversión total de roles generacionales y afrontamiento de las pérdidas del desarrollo asociadas a la jubilación de Carlos y Ana.",
+      "d. Familia en la etapa media (plataforma de despegue): Renegociación del sistema diádico como pareja tras la salida de los hijos del hogar y preparación para el rol de abuelos."
+    ],
+    "answer": [
+      "a. Familia con adolescentes: Flexibilización de los límites intergeneracionales para dar cabida a la autonomía de Mateo y redefinición de las fronteras del sistema frente al cuidado de la madre de Ana."
+    ],
+    "comment": "Según el ciclo vital de Carter y McGoldrick, la etapa se define por el hijo mayor (Mateo, 14 años): «Familia con adolescentes», cuya tarea central es flexibilizar límites para permitir la autonomía del adolescente mientras se redefinen las relaciones con la generación mayor (cuidado de la madre de 73 años).",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 1: Ana, 42 años. MC: Angustia. Concurre a consulta con su médica de referencia. Refiere insomnio, ansiedad y angustia frente al diagnóstico de diabetes tipo 1 de su hijo Mateo, de 14 años. Desde entonces, el hogar atraviesa un período de alta tensión. Ana ha asumido de manera unilateral el cuidado, la administración de insulina y las restricciones alimentarias de Mateo, adoptando una postura de control estricto, siguiendo las recomendaciones médicas que le han realizado a Mateo. Carlos, su esposo y padre de Mateo, se muestra distante, evita hablar del diagnóstico y, cuando surgen discusiones entre Ana y Mateo por las pautas nutricionales, desautoriza abiertamente a Ana frente al adolescente para evitar conflictos con su hijo. A su vez, el espacio que la pareja dedicaba a su vida afectiva se ha visto drásticamente reducido, no solo por las demandas del debut diabético de Mateo, sino porque la madre de Ana (73 años), quien vive a pocas cuadras, ha comenzado a presentar fallas de memoria recientes, requiriendo supervisión constante por parte de la pareja. Ana y Carlos tienen además una hija, Lucía de 9 años."
+  },
+  {
+    "numb": 387,
+    "id": 387,
+    "discipline": "Salud Mental",
+    "SISTEMA": null,
+    "TEMA": "Familia y configuraciones familiares",
+    "question": "El debut de Diabetes Mellitus Tipo 1 en Mateo irrumpe de manera imprevista en el sistema familiar. ¿Cómo se clasifica este tipo de crisis según la teoría familiar sistémica?",
+    "options": [
+      "a. Crisis Normativa",
+      "b. Crisis Paranormativa",
+      "c. Crisis Estructural",
+      "d. Crisis de desvalimiento"
+    ],
+    "answer": [
+      "b. Crisis Paranormativa"
+    ],
+    "comment": "Las enfermedades graves o de debut agudo e imprevisto (como una DM1 en la adolescencia) no forman parte de las transiciones esperables del ciclo vital y constituyen crisis paranormativas (accidentales o no normativas).",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 1: Ana, 42 años. MC: Angustia. Concurre a consulta con su médica de referencia. Refiere insomnio, ansiedad y angustia frente al diagnóstico de diabetes tipo 1 de su hijo Mateo, de 14 años. Desde entonces, el hogar atraviesa un período de alta tensión. Ana ha asumido de manera unilateral el cuidado, la administración de insulina y las restricciones alimentarias de Mateo, adoptando una postura de control estricto, siguiendo las recomendaciones médicas que le han realizado a Mateo. Carlos, su esposo y padre de Mateo, se muestra distante, evita hablar del diagnóstico y, cuando surgen discusiones entre Ana y Mateo por las pautas nutricionales, desautoriza abiertamente a Ana frente al adolescente para evitar conflictos con su hijo. A su vez, el espacio que la pareja dedicaba a su vida afectiva se ha visto drásticamente reducido, no solo por las demandas del debut diabético de Mateo, sino porque la madre de Ana (73 años), quien vive a pocas cuadras, ha comenzado a presentar fallas de memoria recientes, requiriendo supervisión constante por parte de la pareja. Ana y Carlos tienen además una hija, Lucía de 9 años."
+  },
+  {
+    "numb": 388,
+    "id": 388,
+    "discipline": "Salud Mental",
+    "SISTEMA": null,
+    "TEMA": "Familia y configuraciones familiares",
+    "question": "En la viñeta, Carlos desautoriza a Ana frente a Mateo para evitar conflictos. ¿Qué dinámica relacional se está produciendo entre Carlos y Mateo contra Ana?",
+    "options": [
+      "a. Triangulación",
+      "b. Alianza funcional.",
+      "c. Coalición.",
+      "d. Límite flexible."
+    ],
+    "answer": [
+      "c. Coalición."
+    ],
+    "comment": "Una coalición intergeneracional ocurre cuando dos miembros de distinta jerarquía (padre e hijo) se unen explícita o implícitamente en contra o desautorizando a un tercero (la madre), debilitando el subsistema parental.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 1: Ana, 42 años. MC: Angustia. Concurre a consulta con su médica de referencia. Refiere insomnio, ansiedad y angustia frente al diagnóstico de diabetes tipo 1 de su hijo Mateo, de 14 años. Desde entonces, el hogar atraviesa un período de alta tensión. Ana ha asumido de manera unilateral el cuidado, la administración de insulina y las restricciones alimentarias de Mateo, adoptando una postura de control estricto, siguiendo las recomendaciones médicas que le han realizado a Mateo. Carlos, su esposo y padre de Mateo, se muestra distante, evita hablar del diagnóstico y, cuando surgen discusiones entre Ana y Mateo por las pautas nutricionales, desautoriza abiertamente a Ana frente al adolescente para evitar conflictos con su hijo. A su vez, el espacio que la pareja dedicaba a su vida afectiva se ha visto drásticamente reducido, no solo por las demandas del debut diabético de Mateo, sino porque la madre de Ana (73 años), quien vive a pocas cuadras, ha comenzado a presentar fallas de memoria recientes, requiriendo supervisión constante por parte de la pareja. Ana y Carlos tienen además una hija, Lucía de 9 años."
+  },
+  {
+    "numb": 389,
+    "id": 389,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Ciclo Vital, Prevención y Abordaje Integral",
+    "TEMA": "Familia, salud mental y violencia en el PNA",
+    "question": "El Médico de Familia agenda consultas programadas específicas para explorar cómo la diabetes de Mateo afecta las emociones de cada integrante, evaluando activamente las tensiones entre Carlos y Ana para ayudarlos a reestructurar su apoyo. Según la clasificación de Doherty y Baird, ¿en qué nivel de participación familiar se sitúa el profesional?",
+    "options": [
+      "a. Nivel 1: Mínimo énfasis en la familia.",
+      "b. Nivel 2: Información médica e intercambio colaborativo.",
+      "c. Nivel 3 - 4: Apoyo emocional e intervención familiar programada para cambiar patrones disfuncionales breves.",
+      "d. Nivel 5: Terapia familiar sistémica formal en salud mental (Psicoterapia Familiar)"
+    ],
+    "answer": [
+      "c. Nivel 3 - 4: Apoyo emocional e intervención familiar programada para cambiar patrones disfuncionales breves."
+    ],
+    "comment": "En los niveles 3 y 4 de Doherty y Baird, el médico de familia explora sentimientos/reacciones emocionales (nivel 3) y realiza evaluación sistemática e intervención breve planificada sobre patrones interaccionales familiares (nivel 4), sin llegar a psicoterapia familiar formal (nivel 5).",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 1: Ana, 42 años. MC: Angustia. Concurre a consulta con su médica de referencia. Refiere insomnio, ansiedad y angustia frente al diagnóstico de diabetes tipo 1 de su hijo Mateo, de 14 años. Desde entonces, el hogar atraviesa un período de alta tensión. Ana ha asumido de manera unilateral el cuidado, la administración de insulina y las restricciones alimentarias de Mateo, adoptando una postura de control estricto, siguiendo las recomendaciones médicas que le han realizado a Mateo. Carlos, su esposo y padre de Mateo, se muestra distante, evita hablar del diagnóstico y, cuando surgen discusiones entre Ana y Mateo por las pautas nutricionales, desautoriza abiertamente a Ana frente al adolescente para evitar conflictos con su hijo. A su vez, el espacio que la pareja dedicaba a su vida afectiva se ha visto drásticamente reducido, no solo por las demandas del debut diabético de Mateo, sino porque la madre de Ana (73 años), quien vive a pocas cuadras, ha comenzado a presentar fallas de memoria recientes, requiriendo supervisión constante por parte de la pareja. Ana y Carlos tienen además una hija, Lucía de 9 años."
+  },
+  {
+    "numb": 390,
+    "id": 390,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Cardiovascular",
+    "TEMA": "Riesgo cardiovascular global y prevención",
+    "question": "Viñeta 2: Juan, 38 años. Motivo de consulta: Control de salud. Refiere insomnio de conciliación desde hace 2 meses asociado a alto estrés laboral. No otros síntomas. Antecedentes Personales: No fuma. Sedentario, trabaja 9 horas sentado en oficina, no actividad física. Antecedentes Familiares: padre fallecido a los 50 años por cáncer de colon. Examen físico: IMC de 29 kg/m². PA 135/85 mmHg. Sin otros elementos a destacar.<br>6. Dada la combinación de sedentarismo, sobrepeso y estrés laboral, ¿cuál es la recomendación de la Guía de Dislipemias (2024) respecto a la evaluación del riesgo cardiovascular (RCV) de este paciente?",
+    "options": [
+      "a. Aplicar las tablas de Framingham recalibradas y, de obtener un riesgo bajo, no considerar el sedentarismo como factor agravante.",
+      "b. Iniciar tratamiento con estatinas de alta intensidad debido al insomnio, que se considera un equivalente de enfermedad coronaria.",
+      "c. Calcular el RCV mediante tablas de la OPS/OMS, asumiendo que el riesgo real puede ser mayor por el sobrepeso y sedentarismo.",
+      "d. Postergar la estratificación de riesgo hasta que el paciente normalice su patrón de sueño, ya que el estrés invalida el cálculo del RCV."
+    ],
+    "answer": [
+      "c. Calcular el RCV mediante tablas de la OPS/OMS, asumiendo que el riesgo real puede ser mayor por el sobrepeso y sedentarismo."
+    ],
+    "comment": "La guía nacional recomienda estratificar el RCV global con las tablas de OPS/OMS y considerar factores moduladores/agravantes no incluidos en la tabla (como sedentarismo y obesidad/sobrepeso) que pueden situar el riesgo real por encima del estimado.",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 391,
+    "id": 391,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Cardiovascular",
+    "TEMA": "Riesgo cardiovascular global y prevención",
+    "question": "Juan tiene un IMC de 29 kg/m². ¿Qué medida antropométrica es útil para identificar riesgo cardiometabólico independiente?",
+    "options": [
+      "a. Medición de la circunferencia de cuello",
+      "b. Medición del perímetro o circunferencia de cintura (CC)",
+      "c. Índice brazo/tobillo",
+      "d. Pliegue bicipital y tricipital para cálculo de porcentaje graso."
+    ],
+    "answer": [
+      "b. Medición del perímetro o circunferencia de cintura (CC)"
+    ],
+    "comment": "La circunferencia de cintura estima la adiposidad visceral/abdominal y aporta información independiente sobre riesgo cardiometabólico más allá del IMC.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 2: Juan, 38 años. Motivo de consulta: Control de salud. Refiere insomnio de conciliación desde hace 2 meses asociado a alto estrés laboral. No otros síntomas. Antecedentes Personales: No fuma. Sedentario, trabaja 9 horas sentado en oficina, no actividad física. Antecedentes Familiares: padre fallecido a los 50 años por cáncer de colon. Examen físico: IMC de 29 kg/m². PA 135/85 mmHg. Sin otros elementos a destacar."
+  },
+  {
+    "numb": 392,
+    "id": 392,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Endocrino y Metabólico",
+    "TEMA": "Diabetes Mellitus",
+    "question": "Según el algoritmo diagnóstico de la guía de diabetes del MSP (2017), ¿cuál es la conducta más adecuada para el tamizaje de DM2 en este paciente?",
+    "options": [
+      "a. No realizar tamizaje metabólico, ya que es menor de 45 años y no fuma.",
+      "b. Solicitar Hemoglobina Glucosilada (HbA1c) como método diagnóstico inicial.",
+      "c. Realizar tamizaje anual con Glucemia de ayuno en sangre venosa",
+      "d. Realizar una Prueba de Tolerancia Oral a la Glucosa (PTOG) como primer estudio de entrada."
+    ],
+    "answer": [
+      "c. Realizar tamizaje anual con Glucemia de ayuno en sangre venosa"
+    ],
+    "comment": "En adultos <45 años con sobrepeso/obesidad (IMC ≥25) y factores de riesgo adicionales como sedentarismo (y PA ≥130/85), la guía MSP indica tamizaje con glucemia de ayuno en sangre venosa.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 2: Juan, 38 años. Motivo de consulta: Control de salud. Refiere insomnio de conciliación desde hace 2 meses asociado a alto estrés laboral. No otros síntomas. Antecedentes Personales: No fuma. Sedentario, trabaja 9 horas sentado en oficina, no actividad física. Antecedentes Familiares: padre fallecido a los 50 años por cáncer de colon. Examen físico: IMC de 29 kg/m². PA 135/85 mmHg. Sin otros elementos a destacar."
+  },
+  {
+    "numb": 393,
+    "id": 393,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Ciclo Vital, Prevención y Abordaje Integral",
+    "TEMA": "Control en salud (adolescente y adulto)",
+    "question": "¿Cuál es la indicación para Juan según la Guía de Prevención de Cáncer Colorrectal del MSP (2024)?",
+    "options": [
+      "a. Solicitar test de sangre oculta en materia fecal (ESOMFi) cuantitativo cada 2 años a partir de los 50 años.",
+      "b. Iniciar tamizaje con ESOMFi cuantitativo ahora, con un punto de corte de 200 ng/ml.",
+      "c. Juan no pertenece a la \"población de riesgo promedio\"; debe ser derivado a especialista para considerar videocolonoscopía (VCC) y asesoramiento genético.",
+      "d. Realizar tacto rectal anual; no requiere otros estudios antes de los 45 años."
+    ],
+    "answer": [
+      "c. Juan no pertenece a la \"población de riesgo promedio\"; debe ser derivado a especialista para considerar videocolonoscopía (VCC) y asesoramiento genético."
+    ],
+    "comment": "El antecedente de familiar de primer grado (padre) fallecido a los 50 años por cáncer de colon ubica a Juan fuera del riesgo promedio, requiriendo valoración especializada para videocolonoscopía temprana (desde los 40 años o 10 años antes del caso índice) y asesoramiento genético.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 2: Juan, 38 años. Motivo de consulta: Control de salud. Refiere insomnio de conciliación desde hace 2 meses asociado a alto estrés laboral. No otros síntomas. Antecedentes Personales: No fuma. Sedentario, trabaja 9 horas sentado en oficina, no actividad física. Antecedentes Familiares: padre fallecido a los 50 años por cáncer de colon. Examen físico: IMC de 29 kg/m². PA 135/85 mmHg. Sin otros elementos a destacar."
+  },
+  {
+    "numb": 394,
+    "id": 394,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Ciclo Vital, Prevención y Abordaje Integral",
+    "TEMA": "Promoción de la salud y niveles de prevención",
+    "question": "Para abordar su situación clínica actual ¿cuál es la prescripción de actividad física (AF) recomendada siguiendo el modelo FITT?",
+    "options": [
+      "a. AF aeróbica de intensidad moderada, entre 150 y 300 minutos semanales, sumando fortalecimiento muscular 2 veces por semana.",
+      "b. Ejercicio aeróbico vigoroso 30 minutos dos veces por semana para minimizar el riesgo de lesiones.",
+      "c. Reposo hasta que desaparezca el insomnio, para evitar la fatiga crónica.",
+      "d. Actividad física de intensidad leve, ya que el sobrepeso contraindica la AF moderada."
+    ],
+    "answer": [
+      "a. AF aeróbica de intensidad moderada, entre 150 y 300 minutos semanales, sumando fortalecimiento muscular 2 veces por semana."
+    ],
+    "comment": "Las guías OMS/MSP recomiendan en adultos al menos 150 a 300 minutos semanales de actividad aeróbica moderada (o 75–150 min vigorosa) combinada con fortalecimiento muscular 2 o más días por semana.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 2: Juan, 38 años. Motivo de consulta: Control de salud. Refiere insomnio de conciliación desde hace 2 meses asociado a alto estrés laboral. No otros síntomas. Antecedentes Personales: No fuma. Sedentario, trabaja 9 horas sentado en oficina, no actividad física. Antecedentes Familiares: padre fallecido a los 50 años por cáncer de colon. Examen físico: IMC de 29 kg/m². PA 135/85 mmHg. Sin otros elementos a destacar."
+  },
+  {
+    "numb": 395,
+    "id": 395,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Respiratorio",
+    "TEMA": "EPOC",
+    "question": "Viñeta 3: José, 57 años. Trabaja en una carpintería desde hace 30 años. Motivo de consulta: Disnea. Acude a su centro de salud para seguimiento de \"fatiga\" y tos crónica con esputo blanquecino. Refiere que debe detenerse a descansar al caminar cien metros en terreno llano (mMRC grado 3). No ha presentado crisis que hayan requerido antibióticos o corticoides en el último año, ni ingresos hospitalarios. Buen estado general. Estable, SpO2 94% aire ambiente, tórax con ligero aumento del diámetro anteroposterior, murmullo vesicular disminuido globalmente sin ruidos agregados. No presenta edemas ni acropaquia.<br>11. Para confirmar el diagnóstico de EPOC en José, ¿cuál es el criterio espirométrico mandatorio?",
+    "options": [
+      "a. FEV1/FVC pre-broncodilatador < 0.70.",
+      "b. FEV1/FVC pos-broncodilatador < 0.70",
+      "c. FEV1 < 80% del valor predicho tras broncodilatador.",
+      "d. Mejora del FEV1 > 12% y 200 ml tras broncodilatador."
+    ],
+    "answer": [
+      "b. FEV1/FVC pos-broncodilatador < 0.70"
+    ],
+    "comment": "La espirometría pos-broncodilatador con relación FEV1/FVC < 0.70 demuestra limitación persistente al flujo aéreo y es mandatoria para confirmar el diagnóstico de EPOC.",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 396,
+    "id": 396,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Respiratorio",
+    "TEMA": "EPOC",
+    "question": "La espirometría de José muestra un FEV1/FVC de 0.62 y un FEV1 del 65% de su valor predicho. Según la clasificación GOLD de limitación al flujo aéreo, esto corresponde a:",
+    "options": [
+      "a. GOLD 1 (Leve).",
+      "b. GOLD 2 (Moderado)",
+      "c. GOLD 3 (Grave).",
+      "d. GOLD 4 (Muy grave)."
+    ],
+    "answer": [
+      "b. GOLD 2 (Moderado)"
+    ],
+    "comment": "Según GOLD: GOLD 1 ≥80%, GOLD 2 entre 50% y 79% (moderado), GOLD 3 entre 30% y 49% (grave) y GOLD 4 <30% (muy grave). Con FEV1 65% corresponde a GOLD 2.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 3: José, 57 años. Trabaja en una carpintería desde hace 30 años. Motivo de consulta: Disnea. Acude a su centro de salud para seguimiento de \"fatiga\" y tos crónica con esputo blanquecino. Refiere que debe detenerse a descansar al caminar cien metros en terreno llano (mMRC grado 3). No ha presentado crisis que hayan requerido antibióticos o corticoides en el último año, ni ingresos hospitalarios. Buen estado general. Estable, SpO2 94% aire ambiente, tórax con ligero aumento del diámetro anteroposterior, murmullo vesicular disminuido globalmente sin ruidos agregados. No presenta edemas ni acropaquia."
+  },
+  {
+    "numb": 397,
+    "id": 397,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Respiratorio",
+    "TEMA": "EPOC",
+    "question": "Considerando que José tiene un mMRC de 3 y no ha tenido exacerbaciones en el último año, ¿en qué grupo de la herramienta de evaluación ABE se clasifica?",
+    "options": [
+      "a. Grupo A.",
+      "b. Grupo B",
+      "c. Grupo E",
+      "d. Grupo C."
+    ],
+    "answer": [
+      "b. Grupo B"
+    ],
+    "comment": "Sin exacerbaciones moderadas/graves (0–1 sin ingreso), la clasificación depende de los síntomas: mMRC ≥ 2 (tiene mMRC 3) corresponde al Grupo B.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 3: José, 57 años. Trabaja en una carpintería desde hace 30 años. Motivo de consulta: Disnea. Acude a su centro de salud para seguimiento de \"fatiga\" y tos crónica con esputo blanquecino. Refiere que debe detenerse a descansar al caminar cien metros en terreno llano (mMRC grado 3). No ha presentado crisis que hayan requerido antibióticos o corticoides en el último año, ni ingresos hospitalarios. Buen estado general. Estable, SpO2 94% aire ambiente, tórax con ligero aumento del diámetro anteroposterior, murmullo vesicular disminuido globalmente sin ruidos agregados. No presenta edemas ni acropaquia."
+  },
+  {
+    "numb": 398,
+    "id": 398,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Respiratorio",
+    "TEMA": "EPOC",
+    "question": "Según GOLD 2026, ¿cuál es el tratamiento farmacológico inicial preferido para un paciente en el Grupo B como José?",
+    "options": [
+      "a. Monoterapia con LAMA (Anticolinérgico de larga acción) o LABA (Agonista Beta-2 Adrenérgico de Larga Acción).",
+      "b. Combinación de LABA (Agonista Beta-2 Adrenérgico de Larga Acción) + LAMA (Anticolinérgico de larga acción)",
+      "c. Combinación de LABA (Agonista Beta-2 Adrenérgico de Larga Acción) + ICS (Corticosteroide Inhalado).",
+      "d. Triple terapia (LABA + LAMA + ICS)."
+    ],
+    "answer": [
+      "b. Combinación de LABA (Agonista Beta-2 Adrenérgico de Larga Acción) + LAMA (Anticolinérgico de larga acción)"
+    ],
+    "comment": "Desde la actualización ABE de GOLD, la terapia inicial preferida en el Grupo B es la broncodilatación dual LABA + LAMA por mayor alivio sintomático y tolerancia al ejercicio.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 3: José, 57 años. Trabaja en una carpintería desde hace 30 años. Motivo de consulta: Disnea. Acude a su centro de salud para seguimiento de \"fatiga\" y tos crónica con esputo blanquecino. Refiere que debe detenerse a descansar al caminar cien metros en terreno llano (mMRC grado 3). No ha presentado crisis que hayan requerido antibióticos o corticoides en el último año, ni ingresos hospitalarios. Buen estado general. Estable, SpO2 94% aire ambiente, tórax con ligero aumento del diámetro anteroposterior, murmullo vesicular disminuido globalmente sin ruidos agregados. No presenta edemas ni acropaquia."
+  },
+  {
+    "numb": 399,
+    "id": 399,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Respiratorio",
+    "TEMA": "EPOC",
+    "question": "En el seguimiento anual en atención primaria, ¿con qué frecuencia se debe repetir la espirometría para evaluar la progresión de la enfermedad?",
+    "options": [
+      "a. Cada 3 meses.",
+      "b. Cada 6 meses.",
+      "c. Al menos una vez al año",
+      "d. Solo si presenta una exacerbación grave."
+    ],
+    "answer": [
+      "c. Al menos una vez al año"
+    ],
+    "comment": "En el seguimiento del paciente con EPOC estable se recomienda realizar espirometría al menos una vez al año para detectar declives rápidos de la función pulmonar (FEV1).",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 3: José, 57 años. Trabaja en una carpintería desde hace 30 años. Motivo de consulta: Disnea. Acude a su centro de salud para seguimiento de \"fatiga\" y tos crónica con esputo blanquecino. Refiere que debe detenerse a descansar al caminar cien metros en terreno llano (mMRC grado 3). No ha presentado crisis que hayan requerido antibióticos o corticoides en el último año, ni ingresos hospitalarios. Buen estado general. Estable, SpO2 94% aire ambiente, tórax con ligero aumento del diámetro anteroposterior, murmullo vesicular disminuido globalmente sin ruidos agregados. No presenta edemas ni acropaquia."
+  },
+  {
+    "numb": 400,
+    "id": 400,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Cuidados espirituales y duelo",
+    "question": "Viñeta 4: Paciente 55 años. Vive solo. Divorciado. MC: control postoperatorio. Diabético diagnosticado hace 15 años, consulta luego de internación por una amputación de miembro inferior derecho a nivel infrapatelar por complicación infecciosa. Refiere que ha pasado bien, adaptándose al tratamiento con insulinoterapia con el que fue dado de alta, teniendo los controles realizados en ayunas demostraron buen control. Manifiesta que recibe apoyo de integrantes de la iglesia evangelista que se encuentra en su barrio, donde él participa desde hace 8 años. Refiere que a pesar del apoyo, a veces siente que ha perdido la fe.<br>16. Con respecto a los cuidados espirituales en este paciente:",
+    "options": [
+      "a. Los cuidados espirituales básicos y avanzados, deben realizarse por parte del equipo de salud",
+      "b. Es un paciente al que se le deben brindar cuidados espirituales avanzados por la gravedad de la situación",
+      "c. Al tener una religión, excluye al equipo de salud de realizarlos",
+      "d. La escucha activa realizada por el equipo de salud puede mejorar la enfermedad"
+    ],
+    "answer": [
+      "d. La escucha activa realizada por el equipo de salud puede mejorar la enfermedad"
+    ],
+    "comment": "Los cuidados espirituales básicos (escucha activa, empatía, acompañamiento) corresponden a todo el equipo de salud y favorecen el bienestar integral, la adherencia y el afrontamiento de la enfermedad; los avanzados corresponden a referentes capacitados.",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 401,
+    "id": 401,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Cuidados espirituales y duelo",
+    "question": "En cuanto a la valoración clínica espiritual en este paciente:",
+    "options": [
+      "a. El cuestionario GES es el instrumento de elección para el tamizaje rápido en el primer nivel de atención.",
+      "b. La herramienta HOPE es un instrumento cualitativo adecuado y recomendado para explorar la historia espiritual en el contexto de la consulta médica.",
+      "c. Los cuestionarios para valoración clínica espiritual deben ser aplicados durante visitas domiciliarias",
+      "d. Dado que el usuario está cursando un duelo, es recomendable postergar la valoración espiritual"
+    ],
+    "answer": [
+      "b. La herramienta HOPE es un instrumento cualitativo adecuado y recomendado para explorar la historia espiritual en el contexto de la consulta médica."
+    ],
+    "comment": "La guía HOPE (fuentes de esperanza, religión organizada, prácticas espirituales personales, efectos en la atención médica) permite explorar la historia espiritual de forma abierta y respetuosa durante la consulta.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 4: Paciente 55 años. Vive solo. Divorciado. MC: control postoperatorio. Diabético diagnosticado hace 15 años, consulta luego de internación por una amputación de miembro inferior derecho a nivel infrapatelar por complicación infecciosa. Refiere que ha pasado bien, adaptándose al tratamiento con insulinoterapia con el que fue dado de alta, teniendo los controles realizados en ayunas demostraron buen control. Manifiesta que recibe apoyo de integrantes de la iglesia evangelista que se encuentra en su barrio, donde él participa desde hace 8 años. Refiere que a pesar del apoyo, a veces siente que ha perdido la fe."
+  },
+  {
+    "numb": 402,
+    "id": 402,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Cuidados espirituales y duelo",
+    "question": "Con respecto a la valoración de la dimensión espiritual en este paciente:",
+    "options": [
+      "a. Se debe realizar luego de que haya mejorado su relación con su fe a su religión",
+      "b. Es necesario un abordaje interdisciplinario, antes de evaluar la dimensión espiritual",
+      "c. Puede realizarse de manera estructurada o mediante preguntas abiertas",
+      "d. Realizarla en esta etapa de morbilidad puede ser iatrogénico"
+    ],
+    "answer": [
+      "c. Puede realizarse de manera estructurada o mediante preguntas abiertas"
+    ],
+    "comment": "La evaluación espiritual en la práctica clínica puede abordarse mediante guías/cuestionarios estructurados (como FICA o HOPE) o a través de preguntas abiertas integradas en la entrevista.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 4: Paciente 55 años. Vive solo. Divorciado. MC: control postoperatorio. Diabético diagnosticado hace 15 años, consulta luego de internación por una amputación de miembro inferior derecho a nivel infrapatelar por complicación infecciosa. Refiere que ha pasado bien, adaptándose al tratamiento con insulinoterapia con el que fue dado de alta, teniendo los controles realizados en ayunas demostraron buen control. Manifiesta que recibe apoyo de integrantes de la iglesia evangelista que se encuentra en su barrio, donde él participa desde hace 8 años. Refiere que a pesar del apoyo, a veces siente que ha perdido la fe."
+  },
+  {
+    "numb": 403,
+    "id": 403,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Cuidados espirituales y duelo",
+    "question": "En relación a los cuidados espirituales básicos en este paciente:",
+    "options": [
+      "a. Se deben realizar en diálogo con su culto para no generar discrepancias entre el equipo de salud y su religión.",
+      "b. Debe realizarla equipos de salud especializados en cuidados espirituales.",
+      "c. La empatía, escucha activa y la compasión, son parte de estos cuidados.",
+      "d. La empatía, escucha activa y la conexión, son parte de estos cuidados."
+    ],
+    "answer": [
+      "c. La empatía, escucha activa y la compasión, son parte de estos cuidados."
+    ],
+    "comment": "Los cuidados espirituales básicos se sustentan en la presencia genuina, empatía, escucha activa y compasión por parte del equipo tratante, sin requerir formación confesional especializada.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 4: Paciente 55 años. Vive solo. Divorciado. MC: control postoperatorio. Diabético diagnosticado hace 15 años, consulta luego de internación por una amputación de miembro inferior derecho a nivel infrapatelar por complicación infecciosa. Refiere que ha pasado bien, adaptándose al tratamiento con insulinoterapia con el que fue dado de alta, teniendo los controles realizados en ayunas demostraron buen control. Manifiesta que recibe apoyo de integrantes de la iglesia evangelista que se encuentra en su barrio, donde él participa desde hace 8 años. Refiere que a pesar del apoyo, a veces siente que ha perdido la fe."
+  },
+  {
+    "numb": 404,
+    "id": 404,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Ciclo Vital, Prevención y Abordaje Integral",
+    "TEMA": "Familia, salud mental y violencia en el PNA",
+    "question": "En relación con la dinámica familiar y el soporte social de este paciente, considerando el modelo biopsicosocial en el Primer Nivel de Atención, señale la opción correcta:",
+    "options": [
+      "a. Vivir solo y atravesar un cuestionamiento de su fe tras una pérdida corporal severa constituyen factores de riesgo de aislamiento social, por lo que se debe evaluar su red de apoyo informal y familiar.",
+      "b. Al estar divorciado y vivir solo, la intervención sobre el subsistema familiar carece de relevancia clínica en el plan de cuidados.",
+      "c. La red comunitaria de la iglesia debe asumir el acompañamiento emocional para no recargar a la familia biológica.",
+      "d. El familiograma y la evaluación de los apoyos familiares no son recomendables en este caso."
+    ],
+    "answer": [
+      "a. Vivir solo y atravesar un cuestionamiento de su fe tras una pérdida corporal severa constituyen factores de riesgo de aislamiento social, por lo que se debe evaluar su red de apoyo informal y familiar."
+    ],
+    "comment": "Desde el enfoque biopsicosocial, la soledad residencial sumada a una discapacidad reciente (amputación) y crisis en su principal red comunitaria/espiritual aumenta el riesgo de aislamiento y depresión, haciendo clave explorar toda su red de apoyo.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 4: Paciente 55 años. Vive solo. Divorciado. MC: control postoperatorio. Diabético diagnosticado hace 15 años, consulta luego de internación por una amputación de miembro inferior derecho a nivel infrapatelar por complicación infecciosa. Refiere que ha pasado bien, adaptándose al tratamiento con insulinoterapia con el que fue dado de alta, teniendo los controles realizados en ayunas demostraron buen control. Manifiesta que recibe apoyo de integrantes de la iglesia evangelista que se encuentra en su barrio, donde él participa desde hace 8 años. Refiere que a pesar del apoyo, a veces siente que ha perdido la fe."
+  },
+  {
+    "numb": 405,
+    "id": 405,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Salud Sexual, Reproductiva e ITS",
+    "TEMA": "Diversidad sexual y terapia hormonal",
+    "question": "Viñeta 5: Mateo, 35 años. Motivo de consulta: Control de salud de rutina e inicio de seguimiento en el Primer Nivel de Atención. Hombre trans. En tratamiento de afirmación de género con masculinización hormonal (testosterona) desde hace 3 años. Conserva útero y cérvix, sin cirugías de afirmación de género pélvicas. Mantiene relaciones sexuales con mujeres cisgénero y hombres cisgénero. No presenta controles de salud ni tamizajes preventivos en los últimos 5 años. Expresa su deseo de iniciar el trámite de cambio registral en el futuro.<br>21. Al realizar la anamnesis y el registro en la historia clínica orientada a la diversidad en el caso de Mateo, ¿cuál es el estándar clínico recomendado?",
+    "options": [
+      "a. Registrar de forma obligatoria el nombre legal únicamente, hasta que el paciente complete el trámite de cambio registral.",
+      "b. Utilizar el enfoque de dos preguntas: registrar la identidad de género autopercibida (junto con el nombre de uso social) y el sexo asignado al nacer.",
+      "c. Omisionar el sexo asignado al nacer en la historia clínica para evitar situaciones de incomodidad en el equipo asistencial.",
+      "d. Registrar la orientación sexual percibida por el profesional examinador según la apariencia física del paciente."
+    ],
+    "answer": [
+      "b. Utilizar el enfoque de dos preguntas: registrar la identidad de género autopercibida (junto con el nombre de uso social) y el sexo asignado al nacer."
+    ],
+    "comment": "El método de dos pasos/preguntas garantiza trato digno (respetando identidad de género y nombre social independientemente del cambio registral) sin perder información clínica relevante derivada del sexo asignado al nacer y la anatomía conservada.",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 406,
+    "id": 406,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Salud Sexual, Reproductiva e ITS",
+    "TEMA": "Diversidad sexual y terapia hormonal",
+    "question": "Considerando los antecedentes de Mateo (35 años, hombre trans con cérvix conservado), ¿cuál es la conducta indicada para el cribado de cáncer de cuello uterino?",
+    "options": [
+      "a. Suspender el cribado de cérvix debido a que la terapia con testosterona elimina el riesgo de lesiones oncogénicas por VPH",
+      "b. Continuar el cribado rutinario de cuello uterino según las mismas pautas epidemiológicas e intervalos indicados para la población con cérvix (población cisgénero).",
+      "c. Sustituir el tamizaje citológico/molecular por ecografía transvaginal anual como método exclusivo de rastreo.",
+      "d. Indicar una conización preventiva de rutina al cumplir los 40 años debido al uso prolongado de androgenoterapia."
+    ],
+    "answer": [
+      "b. Continuar el cribado rutinario de cuello uterino según las mismas pautas epidemiológicas e intervalos indicados para la población con cérvix (población cisgénero)."
+    ],
+    "comment": "Toda persona que conserve cuello uterino mantiene riesgo de infección por VPH y lesiones cervicales independientemente de su identidad de género o terapia hormonal, por lo que aplican las mismas pautas de tamizaje.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 5: Mateo, 35 años. Motivo de consulta: Control de salud de rutina e inicio de seguimiento en el Primer Nivel de Atención. Hombre trans. En tratamiento de afirmación de género con masculinización hormonal (testosterona) desde hace 3 años. Conserva útero y cérvix, sin cirugías de afirmación de género pélvicas. Mantiene relaciones sexuales con mujeres cisgénero y hombres cisgénero. No presenta controles de salud ni tamizajes preventivos en los últimos 5 años. Expresa su deseo de iniciar el trámite de cambio registral en el futuro."
+  },
+  {
+    "numb": 407,
+    "id": 407,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Salud Sexual, Reproductiva e ITS",
+    "TEMA": "Diversidad sexual y terapia hormonal",
+    "question": "Con respecto a la definición clínica y conceptual de la Identidad de Género, señale la opción correcta:",
+    "options": [
+      "a. Es la atracción física, romántica y emocional profunda que una persona siente hacia otras personas de un género diferente o igual al suyo.",
+      "b. Es una clasificación administrativa realizada exclusivamente por el equipo de salud según la orientación sexual que refiere el paciente.",
+      "c. Es un término sinónimo de la expresión de género, que refiere a la vestimenta y modales adoptados socialmente.",
+      "d. Es la vivencia interna e individual del género tal como cada persona la siente, la cual puede corresponder o no con el sexo asignado al nacer."
+    ],
+    "answer": [
+      "d. Es la vivencia interna e individual del género tal como cada persona la siente, la cual puede corresponder o no con el sexo asignado al nacer."
+    ],
+    "comment": "La identidad de género es la vivencia interna e individual del género tal como cada persona la siente (Principios de Yogyakarta / guías MSP); la atracción refiere a orientación sexual y la vestimenta/conducta externa a expresión de género.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 5: Mateo, 35 años. Motivo de consulta: Control de salud de rutina e inicio de seguimiento en el Primer Nivel de Atención. Hombre trans. En tratamiento de afirmación de género con masculinización hormonal (testosterona) desde hace 3 años. Conserva útero y cérvix, sin cirugías de afirmación de género pélvicas. Mantiene relaciones sexuales con mujeres cisgénero y hombres cisgénero. No presenta controles de salud ni tamizajes preventivos en los últimos 5 años. Expresa su deseo de iniciar el trámite de cambio registral en el futuro."
+  },
+  {
+    "numb": 408,
+    "id": 408,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Salud Sexual, Reproductiva e ITS",
+    "TEMA": "Diversidad sexual y terapia hormonal",
+    "question": "Considerando que Mateo mantiene su tejido mamario (no se ha realizado mastectomía de masculinización/top surgery) y no presenta antecedentes familiares de alto riesgo, ¿cuál es la conducta recomendada para el tamizaje de cáncer de mama en el Primer Nivel de Atención?",
+    "options": [
+      "a. Seguir las mismas pautas de tamizaje mamográfico (edad e intervalos) recomendadas para la población de mujeres cisgénero de riesgo promedio",
+      "b. Suspender el tamizaje mamográfico, ya que la testosterona induce la atrofia completa de los conductos y lobulillos mamarios, anulando el riesgo oncogénico.",
+      "c. Solicitar ecografía mamaria semestral debido al potencial efecto estimulante del tratamiento hormonal con andrógenos.",
+      "d. Indicar resonancia magnética mamaria anual como único estudio validado para hombres trans en hormonización."
+    ],
+    "answer": [
+      "a. Seguir las mismas pautas de tamizaje mamográfico (edad e intervalos) recomendadas para la población de mujeres cisgénero de riesgo promedio"
+    ],
+    "comment": "En hombres trans que no se han realizado mastectomía bilateral (top surgery) y conservan tejido mamario sustancial, se recomienda mantener el tamizaje mamográfico según las edades e intervalos de la población de mujeres cisgénero.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 5: Mateo, 35 años. Motivo de consulta: Control de salud de rutina e inicio de seguimiento en el Primer Nivel de Atención. Hombre trans. En tratamiento de afirmación de género con masculinización hormonal (testosterona) desde hace 3 años. Conserva útero y cérvix, sin cirugías de afirmación de género pélvicas. Mantiene relaciones sexuales con mujeres cisgénero y hombres cisgénero. No presenta controles de salud ni tamizajes preventivos en los últimos 5 años. Expresa su deseo de iniciar el trámite de cambio registral en el futuro."
+  },
+  {
+    "numb": 409,
+    "id": 409,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Salud Sexual, Reproductiva e ITS",
+    "TEMA": "Diversidad sexual y terapia hormonal",
+    "question": "Durante la anamnesis, Mateo menciona que mantiene relaciones sexuales anales/vaginales con penetración con su pareja (hombre cisgénero) y manifiesta duda sobre si la testosterona actúa como método anticonceptivo. ¿Cuál es el consejo clínico adecuado basado en la evidencia?",
+    "options": [
+      "a. Confirmar que el tratamiento con testosterona genera anovulación permanente desde el primer mes, garantizando eficacia anticonceptiva",
+      "b. Explicar que la terapia de masculinización hormonal no es un método anticonceptivo eficaz",
+      "c. Recomendar el uso de anticonceptivos orales combinados con altas dosis de etinilestradiol para no interferir con los niveles plasmáticos de andrógenos.",
+      "d. Se deberían aconsejar métodos anticonceptivos no hormonales."
+    ],
+    "answer": [
+      "b. Explicar que la terapia de masculinización hormonal no es un método anticonceptivo eficaz"
+    ],
+    "comment": "Aunque la testosterona suele inducir amenorrea, la ovulación puede persistir o reanudarse de forma impredecible; por ello no es un método anticonceptivo y debe brindarse consejería anticonceptiva (además de prevención de ITS) si existen prácticas con riesgo de embarazo.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 5: Mateo, 35 años. Motivo de consulta: Control de salud de rutina e inicio de seguimiento en el Primer Nivel de Atención. Hombre trans. En tratamiento de afirmación de género con masculinización hormonal (testosterona) desde hace 3 años. Conserva útero y cérvix, sin cirugías de afirmación de género pélvicas. Mantiene relaciones sexuales con mujeres cisgénero y hombres cisgénero. No presenta controles de salud ni tamizajes preventivos en los últimos 5 años. Expresa su deseo de iniciar el trámite de cambio registral en el futuro."
+  },
+  {
+    "numb": 410,
+    "id": 410,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Respiratorio",
+    "TEMA": "Infecciones respiratorias altas (Resfrío y faringitis)",
+    "question": "Viñeta 6: Marcelo, 16 años. Sano. Motivo de consulta: odinofagia. Refiere dolor de 48 horas de evolución de inicio súbito. Disfagia para sólidos. Presentó fiebre de hasta 39°C constatada en domicilio. Niega tener tos, congestión nasal, rinorrea o irritación ocular. Al examen: TAX 38.7°C. FC 95 lpm. FR 14 rpm. PA 100/60 mmHg. PyM: normocoloreadas, sin exantemas. BF: Se observa edema amigdalino y uvular con presencia de exudados blanquecinos en parches sobre ambas amígdalas. Se aprecian petequias en el paladar blando. Cuello: adenopatías cervicales anteriores de 1.5 cm, bilaterales, móviles y marcadamente dolorosas a la palpación. Abd: no se palpan visceromegalias.<br>26. Utilizando los criterios de Centor para este paciente, ¿cuál es su puntaje y la conducta recomendada según las fuentes?",
+    "options": [
+      "a. 1 punto; se recomienda tratamiento únicamente sintomático.",
+      "b. 2 puntos; el testeo microbiológico es opcional.",
+      "c. 4 puntos; se debe realizar una prueba rápida de antígenos (RADT) o cultivo para confirmar Streptococcus pyogenes.",
+      "d. 4 puntos; se debe iniciar tratamiento antibiótico empírico de inmediato sin necesidad de pruebas."
+    ],
+    "answer": [
+      "c. 4 puntos; se debe realizar una prueba rápida de antígenos (RADT) o cultivo para confirmar Streptococcus pyogenes."
+    ],
+    "comment": "Marcelo suma 4 criterios de Centor: fiebre >38°C (+1), ausencia de tos (+1), adenopatías cervicales anteriores dolorosas (+1) y exudado amigdalino (+1). Con 3–4 puntos, las guías recomiendan confirmar mediante prueba rápida de antígenos o cultivo antes de indicar antibióticos.",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 411,
+    "id": 411,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Respiratorio",
+    "TEMA": "Infecciones respiratorias altas (Resfrío y faringitis)",
+    "question": "Marcelo pregunta cuál es la causa más probable de su condición. Según la epidemiología en adolescentes, ¿cuál es la respuesta correcta?",
+    "options": [
+      "a. El Estreptococo del grupo A (EGA) es responsable de la gran mayoría (>80%) de los casos.",
+      "b. La mononucleosis infecciosa por virus de Epstein-Barr es la causa en el 50% de los adolescentes con exudados.",
+      "c. Los virus respiratorios son la causa más frecuente, incluso si el cuadro sugiere una etiología bacteriana.",
+      "d. Fusobacterium necrophorum es la etiología principal en este grupo etario."
+    ],
+    "answer": [
+      "c. Los virus respiratorios son la causa más frecuente, incluso si el cuadro sugiere una etiología bacteriana."
+    ],
+    "comment": "En adolescentes y adultos, la mayoría de las faringitis agudas (incluso aquellas con puntaje de Centor elevado; con 4 puntos la probabilidad de EGA ronda ~50%) tienen etiología viral, por eso se sugiere confirmación microbiológica.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 6: Marcelo, 16 años. Sano. Motivo de consulta: odinofagia. Refiere dolor de 48 horas de evolución de inicio súbito. Disfagia para sólidos. Presentó fiebre de hasta 39°C constatada en domicilio. Niega tener tos, congestión nasal, rinorrea o irritación ocular. Al examen: TAX 38.7°C. FC 95 lpm. FR 14 rpm. PA 100/60 mmHg. PyM: normocoloreadas, sin exantemas. BF: Se observa edema amigdalino y uvular con presencia de exudados blanquecinos en parches sobre ambas amígdalas. Se aprecian petequias en el paladar blando. Cuello: adenopatías cervicales anteriores de 1.5 cm, bilaterales, móviles y marcadamente dolorosas a la palpación. Abd: no se palpan visceromegalias."
+  },
+  {
+    "numb": 412,
+    "id": 412,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Respiratorio",
+    "TEMA": "Infecciones respiratorias altas (Resfrío y faringitis)",
+    "question": "¿Cuál es el objetivo principal de administrar antibióticos en un caso confirmado de faringitis estreptocócica?",
+    "options": [
+      "a. Reducir la duración de los síntomas en al menos 5 días.",
+      "b. Evitar la progresión a una glomerulonefritis postestreptocócica, la cual se previene siempre con el tratamiento.",
+      "c. Tratar el dolor de forma más efectiva que con analgésicos orales.",
+      "d. Prevenir complicaciones no supurativas, específicamente la fiebre reumática aguda."
+    ],
+    "answer": [
+      "d. Prevenir complicaciones no supurativas, específicamente la fiebre reumática aguda."
+    ],
+    "comment": "El principal objetivo del tratamiento antibiótico en la faringitis por Streptococcus pyogenes es prevenir la fiebre reumática aguda (además de reducir complicaciones supurativas locales, contagiosidad y acortar levemente ~1 día los síntomas).",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 6: Marcelo, 16 años. Sano. Motivo de consulta: odinofagia. Refiere dolor de 48 horas de evolución de inicio súbito. Disfagia para sólidos. Presentó fiebre de hasta 39°C constatada en domicilio. Niega tener tos, congestión nasal, rinorrea o irritación ocular. Al examen: TAX 38.7°C. FC 95 lpm. FR 14 rpm. PA 100/60 mmHg. PyM: normocoloreadas, sin exantemas. BF: Se observa edema amigdalino y uvular con presencia de exudados blanquecinos en parches sobre ambas amígdalas. Se aprecian petequias en el paladar blando. Cuello: adenopatías cervicales anteriores de 1.5 cm, bilaterales, móviles y marcadamente dolorosas a la palpación. Abd: no se palpan visceromegalias."
+  },
+  {
+    "numb": 413,
+    "id": 413,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Respiratorio",
+    "TEMA": "Infecciones respiratorias altas (Resfrío y faringitis)",
+    "question": "Si se confirma la presencia de EGA y considerando que el paciente no tiene alergias medicamentosas, ¿cuál es el esquema de tratamiento de primera línea preferido?",
+    "options": [
+      "a. Amoxicilina 500 mg cada 8 horas durante 10 días.",
+      "b. Azitromicina 500 mg una vez al día por 3 días.",
+      "c. Amoxicilina-clavulanato 875/125 mg cada 12 horas por 7 días.",
+      "d. Penicilina G benzatínica 1.2 millones de UI vía intramuscular, únicamente si hay riesgo de mala adherencia."
+    ],
+    "answer": [
+      "a. Amoxicilina 500 mg cada 8 horas durante 10 días."
+    ],
+    "comment": "La amoxicilina oral (o penicilina V) por 10 días es el tratamiento de primera línea por su eficacia uniforme frente a EGA (sin resistencia reportada), espectro estrecho y seguridad. No se requiere inhibidor de betalactamasas ni macrólidos salvo alergia.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 6: Marcelo, 16 años. Sano. Motivo de consulta: odinofagia. Refiere dolor de 48 horas de evolución de inicio súbito. Disfagia para sólidos. Presentó fiebre de hasta 39°C constatada en domicilio. Niega tener tos, congestión nasal, rinorrea o irritación ocular. Al examen: TAX 38.7°C. FC 95 lpm. FR 14 rpm. PA 100/60 mmHg. PyM: normocoloreadas, sin exantemas. BF: Se observa edema amigdalino y uvular con presencia de exudados blanquecinos en parches sobre ambas amígdalas. Se aprecian petequias en el paladar blando. Cuello: adenopatías cervicales anteriores de 1.5 cm, bilaterales, móviles y marcadamente dolorosas a la palpación. Abd: no se palpan visceromegalias."
+  },
+  {
+    "numb": 414,
+    "id": 414,
+    "discipline": "Medicina Familiar",
+    "SISTEMA": "Respiratorio",
+    "TEMA": "Infecciones respiratorias altas (Resfrío y faringitis)",
+    "question": "En cuanto al manejo sintomático de Marcelo ¿qué intervención tiene mayor nivel de recomendación para el alivio del dolor?",
+    "options": [
+      "a. El uso rutinario de glucocorticoides sistémicos (como dexametasona) para reducir la inflamación.",
+      "b. Antibióticos inmediatos, ya que estos suelen resolver el dolor en menos de 12 horas.",
+      "c. Analgésicos orales sistémicos como el ibuprofeno o el paracetamol.",
+      "d. Caramelos de benzocaína como terapia única debido a su inicio de acción ultra rápido."
+    ],
+    "answer": [
+      "c. Analgésicos orales sistémicos como el ibuprofeno o el paracetamol."
+    ],
+    "comment": "Los AINE (ibuprofeno) y el paracetamol por vía oral constituyen el tratamiento de primera línea con mayor respaldo para aliviar la odinofagia y la fiebre en la faringitis aguda.",
+    "infoQuesto": "1er Parcial 01/08/2026",
+    "vignetteContext": "Viñeta 6: Marcelo, 16 años. Sano. Motivo de consulta: odinofagia. Refiere dolor de 48 horas de evolución de inicio súbito. Disfagia para sólidos. Presentó fiebre de hasta 39°C constatada en domicilio. Niega tener tos, congestión nasal, rinorrea o irritación ocular. Al examen: TAX 38.7°C. FC 95 lpm. FR 14 rpm. PA 100/60 mmHg. PyM: normocoloreadas, sin exantemas. BF: Se observa edema amigdalino y uvular con presencia de exudados blanquecinos en parches sobre ambas amígdalas. Se aprecian petequias en el paladar blando. Cuello: adenopatías cervicales anteriores de 1.5 cm, bilaterales, móviles y marcadamente dolorosas a la palpación. Abd: no se palpan visceromegalias."
+  },
+  {
+    "numb": 415,
+    "id": 415,
+    "discipline": "Salud Mental",
+    "SISTEMA": null,
+    "TEMA": "Violencia basada en género y doméstica",
+    "question": "Según el Manual \"Atención de salud para las mujeres que han sufrido violencia de pareja o violencia sexual\", ¿qué acción se debe evitar durante la atención de primera línea a una mujer que sufre violencia basada en género?",
+    "options": [
+      "a. Garantizar un entorno de consulta seguro, privado y confidencial.",
+      "b. Escuchar de manera activa, respetando los tiempos de la mujer.",
+      "c. Convencer a la mujer para que abandone de inmediato la relación violenta.",
+      "d. Ofrecer información y recursos para que ella tome sus propias decisiones."
+    ],
+    "answer": [
+      "c. Convencer a la mujer para que abandone de inmediato la relación violenta."
+    ],
+    "comment": "El apoyo de primera línea (ANIMA) enfatiza escuchar sin juzgar y respetar la autonomía de la mujer; nunca se debe presionar o intentar convencerla de tomar decisiones apresuradas (como abandonar inmediatamente la relación) que puedan aumentar su riesgo.",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 416,
+    "id": 416,
+    "discipline": "Salud Mental",
+    "SISTEMA": null,
+    "TEMA": "Violencia basada en género y doméstica",
+    "question": "De acuerdo con las directrices de la OMS citadas en el Manual, ¿cuál es la recomendación respecto a la detección de la violencia?",
+    "options": [
+      "a. Se exige la aplicación de un cuestionario de indagación sistemática a todas las pacientes sin excepción.",
+      "b. Se prohíbe a los médicos preguntar sobre el tema a menos que haya denuncia judicial previa.",
+      "c. Se recomienda el método de tamizaje o detección universal en las consultas del PNA.",
+      "d. Se alienta a mencionar el tema ante indicadores de riesgo tales como lesiones o relatos."
+    ],
+    "answer": [
+      "d. Se alienta a mencionar el tema ante indicadores de riesgo tales como lesiones o relatos."
+    ],
+    "comment": "Las directrices de la OMS no recomiendan el tamizaje universal indiscriminado cuando no existen condiciones mínimas de privacidad/respuesta, sino la indagación clínica dirigida ante signos, síntomas o indicadores de sospecha en un entorno seguro.",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 417,
+    "id": 417,
+    "discipline": "Salud Mental",
+    "SISTEMA": null,
+    "TEMA": "Depresión (adolescencia y adulto mayor)",
+    "question": "Según la \"Guía de práctica clínica: Abordaje de la depresión en el primer nivel de atención\", ¿qué diferencias se identifican entre duelo y depresión?",
+    "options": [
+      "a. En el duelo predomina la ideación delirante, mientras que en la depresión la autoestima se mantiene intacta.",
+      "b. En el duelo la autoestima se encuentra conservada, mientras que en la depresión se encuentra frecuentemente afectada.",
+      "c. En el duelo el humor es menos constante, mientras que en la depresión los síntomas disminuyen drásticamente en días.",
+      "d. En el duelo predomina la desesperanza, mientras que en la depresión el sentimiento imperante es solo de pérdida."
+    ],
+    "answer": [
+      "b. En el duelo la autoestima se encuentra conservada, mientras que en la depresión se encuentra frecuentemente afectada."
+    ],
+    "comment": "En el duelo normal predomina el sentimiento de vacío y pérdida con autoestima generalmente conservada; en el episodio depresivo mayor son frecuentes los sentimientos de inutilidad, desvalorización y culpa patológica.",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 418,
+    "id": 418,
+    "discipline": "Salud Mental",
+    "SISTEMA": null,
+    "TEMA": "Conducta suicida y prevención del suicidio",
+    "question": "Un profesional de la salud del PNA evalúa a un paciente que expresa reiteradamente: \"Desearía acostarme a dormir y no despertar más para terminar con esta angustia\". Sin embargo, el usuario niega explícitamente la intención de hacerse daño o de planificar un método para finalizar con su vida. ¿Cómo caracterizaría la sintomatología referida?",
+    "options": [
+      "a. Conducta autolesiva no suicida.",
+      "b. Ideación suicida con plan implícito.",
+      "c. Ideas de muerte sin planificación suicida.",
+      "d. Intención suicida pura."
+    ],
+    "answer": [
+      "c. Ideas de muerte sin planificación suicida."
+    ],
+    "comment": "Expresar deseos de morir o no despertar sin intención activa de provocarse la muerte ni un plan elaborado corresponde a ideas de muerte / ideación pasiva sin planificación suicida, lo que igual requiere valoración clínica cuidadosa del riesgo.",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 419,
+    "id": 419,
+    "discipline": "Salud Mental",
+    "SISTEMA": null,
+    "TEMA": "Conducta suicida y prevención del suicidio",
+    "question": "Un paciente egresa de una internación psiquiátrica luego de haber realizado un Intento de Autoeliminación (IAE), según la Guía de práctica clínica \"Abordaje de la conducta suicida\" ¿cómo se caracteriza el \"período de transición\"?",
+    "options": [
+      "a. La internación suprime el riesgo de un nuevo intento de suicidio.",
+      "b. Durante el primer mes luego del alta, el riesgo de suicidio disminuye.",
+      "c. La tasa de suicidio se incrementa respecto de población general.",
+      "d. El riesgo de recidiva aumenta dos años después de la internación"
+    ],
+    "answer": [
+      "c. La tasa de suicidio se incrementa respecto de población general."
+    ],
+    "comment": "Las primeras semanas y meses posteriores al alta de una internación psiquiátrica por IAE («período de transición») constituyen una etapa de muy alto riesgo en la que la tasa de suicidio es marcadamente superior a la de la población general, exigiendo seguimiento estrecho.",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 420,
+    "id": 420,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Profesionalismo y evaluación por competencias",
+    "question": "¿Cuál de las siguientes afirmaciones define mejor el profesionalismo médico?",
+    "options": [
+      "a. Es la demostración de competencia científica y habilidades clínicas que permiten resolver eficazmente los problemas de salud de los pacientes.",
+      "b. Es el conjunto de conocimientos, habilidades, valores que sustentan una práctica médica científica, ética y humanista, que fomenta la confianza entre paciente y sociedad.",
+      "c. Es la adhesión rigurosa a las normas, protocolos y regulaciones institucionales como principal expresión de una práctica profesional de calidad.",
+      "d. Es una característica personal basada principalmente en la vocación y la integridad individual, que se mantiene estable a lo largo de la vida profesional y depende de la formación."
+    ],
+    "answer": [
+      "b. Es el conjunto de conocimientos, habilidades, valores que sustentan una práctica médica científica, ética y humanista, que fomenta la confianza entre paciente y sociedad."
+    ],
+    "comment": "El profesionalismo médico integra competencias científicas, éticas, comunicacionales y actitudinales al servicio del paciente y de la sociedad, sosteniendo el contrato social y la confianza pública en la profesión.",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 421,
+    "id": 421,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Profesionalismo y evaluación por competencias",
+    "question": "Un docente desea evaluar si un estudiante es capaz de comunicar un diagnóstico de hipertensión a un paciente, explorar sus preocupaciones y construir un plan terapéutico compartido en un escenario estandarizado con un actor (ECPS). ¿En qué nivel de la pirámide de Miller se sitúa principalmente esta evaluación?",
+    "options": [
+      "a. Saber (Knows), porque evalúa conocimientos teóricos sobre comunicación.",
+      "b. Saber cómo (Knows how), porque el estudiante explica cómo actuaría frente al paciente.",
+      "c. Mostrar cómo (Shows how), porque demuestra su desempeño en una situación clínica simulada.",
+      "d. Hacer (Does), porque evalúa el desempeño del estudiante en la práctica clínica habitual con pacientes reales."
+    ],
+    "answer": [
+      "c. Mostrar cómo (Shows how), porque demuestra su desempeño en una situación clínica simulada."
+    ],
+    "comment": "En la pirámide de Miller, los exámenes clínicos con pacientes simulados/estandarizados (ECOE/ECPS) corresponden al nivel «Mostrar cómo» (Shows how), en contraste con «Hacer» (desempeño en la práctica real).",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 422,
+    "id": 422,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Toma de decisiones compartidas",
+    "question": "Un hombre de 74 años con fibrilación auricular no valvular debe iniciar tratamiento anticoagulante. Existen varias alternativas terapéuticas con eficacia comparable, pero con diferencias en el riesgo de sangrado, la necesidad de controles periódicos y el costo. El paciente pregunta: \"Doctor, ¿qué haría usted si estuviera en mi lugar?\" ¿Cuál de las siguientes respuestas refleja mejor la toma de decisiones compartidas?",
+    "options": [
+      "a. \"La evidencia muestra que una de las opciones que le propongo ofrece mejores resultados en pacientes con patologías similares a la que usted tiene, por lo que es esa la que le recomiendo.\"",
+      "b. \"Le explicaré las alternativas, beneficios y riesgos; y luego me gustaría conocer los aspectos importantes para usted, antes de decidir juntos cuál se adapta mejor a su situación.\"",
+      "c. \"Todas las opciones que le estoy proponiendo son válidas para usted desde el punto de vista científico, por lo que la decisión depende exclusivamente de usted quien es el beneficiario.\"",
+      "d. \"Mi obligación profesional es indicarle el tratamiento que considero más adecuado para su situación actual; si usted no está de acuerdo, podemos solicitar una segunda opinión, es su derecho.\""
+    ],
+    "answer": [
+      "b. \"Le explicaré las alternativas, beneficios y riesgos; y luego me gustaría conocer los aspectos importantes para usted, antes de decidir juntos cuál se adapta mejor a su situación.\""
+    ],
+    "comment": "La toma de decisiones compartidas combina la mejor evidencia médica (explicar opciones, riesgos y beneficios) con los valores y preferencias del paciente antes de consensuar una decisión conjunta (evitando tanto el paternalismo como el abandono decisional).",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 423,
+    "id": 423,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Desgaste por empatía y Síndrome de Burnout",
+    "question": "Una médica de 31 años comenzó hace ocho meses a trabajar en el hospital. Al incorporarse se ofrecía voluntariamente para cubrir guardias, permanecía varias horas después del horario laboral y manifestaba que \"por fin había encontrado el trabajo de sus sueños\". Actualmente comenta que el esfuerzo que realiza no se corresponde con el reconocimiento recibido, siente que nunca logra terminar sus tareas y duda de su capacidad para responder adecuadamente a las demandas asistenciales. A pesar de ello, continúa manteniendo un alto nivel de compromiso laboral. ¿En qué fase del síndrome de burnout se encuentra?",
+    "options": [
+      "a. Fase de apatía",
+      "b. Fase de frustración.",
+      "c. Fase inicial o de entusiasmo.",
+      "d. Fase de estancamiento."
+    ],
+    "answer": [
+      "d. Fase de estancamiento."
+    ],
+    "comment": "Tras la fase de entusiasmo inicial, la fase de estancamiento (o desilusión temprana en el modelo evolutivo de Edelwich y Brodsky) aparece cuando se percibe desequilibrio entre el esfuerzo invertido y las recompensas obtenidas, surgen dudas de eficacia, pero aún se sostiene el compromiso laboral antes de pasar a la frustración y la apatía.",
+    "infoQuesto": "1er Parcial 01/08/2026"
+  },
+  {
+    "numb": 424,
+    "id": 424,
+    "discipline": "Psicología Médica",
+    "SISTEMA": null,
+    "TEMA": "Toma de decisiones compartidas",
+    "question": "María José trabaja en varias casas de familia en Maldonado. El miércoles fue a la policlínica muy molesta y con mucho dolor abdominal. El médico le da pase al cirujano a la brevedad porque en el examen físico constata una hernia inguinal. En una de las consultas el cirujano le plantea: \"En función de lo que venimos conversando ...Dime qué es lo más importante para ti ante esta realidad, ¿cuándo hacerla? Te parece antes de que empiece la temporada, así damos tiempo a la recuperación.\" Según el modelo de los tres diálogos de Brunett, este planteo a qué momento corresponde.",
+    "options": [
+      "a. al inicio de la RMP",
+      "b. a la Charla de Equipo",
+      "c. a la charla de Opciones",
+      "d. a la charla de Decisiones."
+    ],
+    "answer": [
+      "d. a la charla de Decisiones."
+    ],
+    "comment": "En el modelo de los tres diálogos (Elwyn/Brunett), la Charla de Decisiones (Decision Talk) se centra en explorar qué es lo más importante para el paciente en función de su contexto vital y avanzar hacia una preferencia informada y un acuerdo concreto sobre qué hacer y cuándo.",
+    "infoQuesto": "1er Parcial 01/08/2026"
   }
 ];
