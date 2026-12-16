@@ -173,6 +173,7 @@
                         "Riesgo cardiovascular global y prevención",
                         "Cardiopatía isquémica y angina estable",
                         "Patología arterial periférica",
+                        "Insuficiencia venosa crónica",
                         "Tromboflebitis superficial"
                     ]
                 },
@@ -199,7 +200,7 @@
                     system: "Endocrino y Metabólico",
                     topics: [
                         "Diabetes Mellitus",
-                        "Distiroidismos e hipertiroidismo"
+                        "Distiroidismos (hipo e hipertiroidismo)"
                     ]
                 },
                 {
@@ -234,7 +235,8 @@
                         "Acné",
                         "Dermatitis de contacto",
                         "Micosis superficiales (Pitiriasis versicolor e intertrigo)",
-                        "Psoriasis"
+                        "Psoriasis",
+                        "Herpes zóster"
                     ]
                 },
                 {
@@ -275,7 +277,8 @@
                     "Dolor (semiología, dimensiones y dolor crónico)",
                     "Psicoprofilaxis y ansiedad posquirúrgica",
                     "Cuidados espirituales y duelo",
-                    "Desgaste por empatía y Síndrome de Burnout"
+                    "Desgaste por empatía y Síndrome de Burnout",
+                    "Profesionalismo y evaluación por competencias"
                 ],
                 "Salud Mental": [
                     "Familia y configuraciones familiares",
@@ -283,6 +286,7 @@
                     "Adolescencia y subjetividad",
                     "Trastornos de ansiedad y pánico",
                     "Depresión (adolescencia y adulto mayor)",
+                    "Conducta suicida y prevención del suicidio",
                     "Adulto mayor (maltrato y suicidio)",
                     "Consumo problemático de sustancias",
                     "Violencia basada en género y doméstica"
@@ -825,12 +829,38 @@
                     vignetteBox.hidden = true;
                 }
 
-                // Enunciado seguro por párrafos
+                // Enunciado seguro por párrafos e imágenes asociadas
                 queText.innerHTML = "";
                 splitHtmlParagraphs(q.question).forEach(function (line) {
                     var p = document.createElement("p");
                     p.textContent = line;
                     queText.appendChild(p);
+                });
+
+                var imageUrls = [];
+                if (typeof q.image === "string" && q.image.trim()) {
+                    imageUrls.push(q.image.trim());
+                }
+                if (Array.isArray(q.images)) {
+                    q.images.forEach(function (u) {
+                        if (typeof u === "string" && u.trim()) imageUrls.push(u.trim());
+                    });
+                }
+                var imgTagRegex = /<img[^>]+src=["']([^"']+)["'][^>]*>/gi;
+                var imgMatch;
+                while ((imgMatch = imgTagRegex.exec(String(q.question || ""))) !== null) {
+                    if (imageUrls.indexOf(imgMatch[1]) === -1) {
+                        imageUrls.push(imgMatch[1]);
+                    }
+                }
+                imageUrls.forEach(function (src) {
+                    if (/^(https?:\/\/|\/|\.\/)/i.test(src)) {
+                        var img = document.createElement("img");
+                        img.src = src;
+                        img.alt = "Imagen adjunta de la pregunta";
+                        img.loading = "lazy";
+                        queText.appendChild(img);
+                    }
                 });
 
                 var correctArr = Array.isArray(q.answer) ? q.answer : (q.answer ? [q.answer] : []);
