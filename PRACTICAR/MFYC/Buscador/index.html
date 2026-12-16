@@ -3,116 +3,1231 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedQuizz · Práctica por Temas</title>
+    <meta name="description" content="Practicá preguntas de Medicina Familiar organizadas por sistema y tema, Psicología Médica y Salud Mental." />
+    <meta property="og:title" content="MedQuizz · Práctica por Temas" />
+    <meta property="og:description" content="Practicá preguntas de Medicina Familiar organizadas por sistema y tema, Psicología Médica y Salud Mental." />
     <meta property="og:type" content="website" />
-    <script src="https://kit.fontawesome.com/f5e72e50e2.js" crossorigin="anonymous"></script>
-
-    <title>RandomQuiz</title>
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="stylesheet" href="style.css">
-    <!-- FontAweome CDN Link for Icons-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
-    
-    
 </head>
 <body>
-    <header class="bg-white shadow-md">
-        <div class="container1 mx-auto flex justify-between items-center p-4" id="headerCont">
-            <div class="flex items-center">
-                <img alt="logo" class="logo" height="100" src="https://ezeote.github.io/medquizz/Media/miLogo2.png" width=""/>
-            </div>
+    <header>
+        <div class="container1" id="headerCont">
+            <button type="button" class="brand_btn" id="brand-home-btn">
+                <span class="brand_mark" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 5v14M5 12h14"></path>
+                    </svg>
+                </span>
+                <span class="brand_text">MedQuizz</span>
+            </button>
+
             <h1>PRACTICÁ POR TEMAS</h1>
-            <div class="flex-grow text-center">
-                <h1 class="text-xl font-bold"></h1>
-            </div>
-            <nav>
-                <ul class="flex space-x-4">
-                    <li>
-                        <a class="text-gray-700 hover:text-blue-500" href="https://ezeote.github.io/medquizz">Inicio</a>
-                    </li>
-                    <input class="buscador" type="text" placeholder="Search..">
-                </ul>
+
+            <nav class="header_nav" aria-label="Navegación principal">
+                <button type="button" class="nav_link_btn is-active" id="nav-setup-btn">Elegir temas</button>
+                <button type="button" class="nav_link_btn" id="nav-all-btn">Práctica libre</button>
             </nav>
-        </div>
-    </header> 
-  
 
-    <!-- Info Box -->
-    <div class="info_box activeInfo">
-        
-        <div class="info-title"><p>Preguntas aleatorias o todas las del tema elegido</p></div>
-                <!-- Selección de disciplina -->
-                <div class="discipline_selection">
-                    <h2>Elegí uno o más módulos</h2>
-                    <label><input type="checkbox" name="discipline" value="Psicología Médica"> Psicología Médica </label> <br>
-                    <label><input type="checkbox" name="discipline" value="Medicina Familiar"> Medicina Familiar </label> <br>
-                    <label><input type="checkbox" name="discipline" value="Salud Mental"> Salud Mental </label>
+            <div class="search_wrap" id="search-wrap">
+                <input class="buscador" id="search-input" type="search" placeholder="Buscar pregunta o tema…" aria-label="Buscar pregunta o tema">
+                <div id="search-results" role="region" aria-label="Resultados de búsqueda"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Selector de módulos, sistemas y temas -->
+    <main class="info_box activeInfo" id="setup-box">
+        <div class="info-title">
+            <h2>Practicá por módulos, sistemas y temas</h2>
+            <p>Elegí uno o más módulos y luego marcá los sistemas o temas que querés repasar, o dejalos sin marcar para practicar todo el módulo.</p>
+        </div>
+
+        <div class="discipline_selection">
+            <div class="section_heading_row">
+                <h3>1. Elegí uno o más módulos</h3>
+                <button type="button" class="text_action_btn" id="select-all-modules-btn">Seleccionar los 3 módulos</button>
+            </div>
+            <div class="discipline_grid" id="discipline-grid">
+                <label>
+                    <input type="checkbox" name="discipline" value="Medicina Familiar" checked>
+                    <span class="discipline_label_body">
+                        <span>Medicina Familiar</span>
+                        <span class="discipline_count" data-disc-count="Medicina Familiar">0 preguntas</span>
+                    </span>
+                </label>
+                <label>
+                    <input type="checkbox" name="discipline" value="Psicología Médica">
+                    <span class="discipline_label_body">
+                        <span>Psicología Médica</span>
+                        <span class="discipline_count" data-disc-count="Psicología Médica">0 preguntas</span>
+                    </span>
+                </label>
+                <label>
+                    <input type="checkbox" name="discipline" value="Salud Mental">
+                    <span class="discipline_label_body">
+                        <span>Salud Mental</span>
+                        <span class="discipline_count" data-disc-count="Salud Mental">0 preguntas</span>
+                    </span>
+                </label>
+            </div>
+        </div>
+
+        <div class="topic_selection">
+            <div class="topic_toolbar">
+                <div>
+                    <h3>2. Elegí uno o más temas</h3>
+                    <p class="topic_hint" id="topic-selection-hint">Ninguno marcado: se incluirán todas las preguntas de los módulos elegidos.</p>
                 </div>
-                <div class="topic_selection">
-                    <h2>Elegí uno o más temas</h2>
-                    <p class="topic_hint">Primero elegí un módulo. Al seleccionar un tema, se mostrarán todas sus preguntas; <br> Si no elegís ningun tema, se mostraran todas las preguntas de ese módulo.</p>
-                    <div id="topic-options" aria-live="polite">
-                        <p>Seleccioná un módulo para ver sus temas.</p>
-                    </div>
+                <div class="topic_controls">
+                    <input type="search" id="topic-filter-input" class="topic_filter_input" placeholder="Filtrar sistema o tema…" aria-label="Filtrar sistema o tema">
+                    <button type="button" id="clear-topics-btn" class="clear_topics_btn" hidden>Limpiar temas</button>
                 </div>
+            </div>
+
+            <div id="topic-options" aria-live="polite"></div>
+        </div>
+
         <div class="buttons">
-            <button class="quit"><a href="https://ezeote.github.io/medquizz/BCP/index.html">Salir</a></button>
-            <button class="restart">Continuar</button>
+            <div class="footer_setup_left">
+                <div class="order_segmented" role="group" aria-label="Orden de preguntas">
+                    <button type="button" id="order-random-btn">Aleatorio</button>
+                    <button type="button" id="order-logical-btn" class="is-active">Ordenado por tema</button>
+                </div>
+                <p class="matching_summary" id="matching-summary"></p>
+            </div>
+            <button type="button" class="restart" id="start-quiz-btn">Comenzar práctica</button>
         </div>
-    </div>
+    </main>
 
-    <!-- BUSCADOR -->
-    <div id="search-results" style="position: absolute; z-index: 9; background: white; border: 1px solid #ccc; display: none;"></div>
-    
-
-
-    <!-- Quiz Box -->
-    <div class="quiz_box">
-        <div class="info_preg"></div>
+    <!-- Vista de pregunta -->
+    <div class="quiz_box" id="quiz-box">
+        <div class="info_preg" id="quiz-meta-bar"></div>
         <section>
-            <div class="que_text">
-                <!-- Here I've inserted question from JavaScript -->
+            <div class="vignette_box" id="vignette-box" hidden>
+                <button type="button" class="vignette_toggle" id="vignette-toggle-btn" aria-expanded="false">
+                    <span>Contexto de la viñeta clínica</span>
+                    <span id="vignette-toggle-icon">+</span>
+                </button>
+                <div class="vignette_body" id="vignette-body" hidden></div>
             </div>
-            <div class="option_list">
-                <!-- Here I've inserted options from JavaScript -->
+
+            <div class="que_text" id="que-text"></div>
+            <div class="anulada_notice" id="anulada-notice" hidden>
+                Esta pregunta fue marcada como <strong>ANULADA</strong> en el parcial original. Podés revisar las opciones y la explicación clínica igualmente.
             </div>
-            <div class="comment_section" id="comment_section">
-                <!-- Comment will be displayed here -->
-            </div>
+            <div class="option_list" id="option-list" role="radiogroup" aria-label="Opciones de respuesta"></div>
+            <div class="comment_section" id="comment_section"></div>
         </section>
     </div>
 
-    <div class="footerNav">
-        <button class="prev_btn">←</button>
-        <div class="total_que"></div>
-        <button class="next_btn">→</button>
+    <div class="footerNav" id="footer-nav">
+        <button type="button" class="prev_btn" id="prev-btn">← Anterior</button>
+        <div class="total_que" id="total-que"></div>
+        <button type="button" class="next_btn" id="next-btn">Siguiente →</button>
     </div>
 
-  <!-- Result Box -->
-  <div class="result_box">
-    <div class="mainResult">
-        <div class="complete_text">FINALIZADO!</div>
-        <div class="score_text">
-            <!-- Here I've inserted Score Result from JavaScript -->
+    <!-- Vista de resultados -->
+    <div class="result_box" id="result-box">
+        <div class="mainResult">
+            <div class="complete_text">Resultado de la práctica</div>
+            <div class="mainCircle" id="result-circle">
+                <div class="mainCircle_inner">
+                    <span class="mainCircle_pct" id="result-pct">0%</span>
+                    <span class="mainCircle_sub" id="result-sub">0 / 0 correctas</span>
+                </div>
+            </div>
+            <div class="score_text" id="score-text"></div>
+        </div>
+
+        <div class="question_results_col">
+            <h3>Revisión por pregunta</h3>
+            <p class="question_results_hint">Hacé clic en cualquier número para volver a esa pregunta y revisar su explicación.</p>
+            <div class="question_results" id="question-results"></div>
+            <div class="result_legend">Verde: correcta · Rojo: incorrecta · Gris: sin responder</div>
+        </div>
+
+        <div class="buttons">
+            <button type="button" class="quit" id="retry-btn">Practicar de nuevo</button>
+            <button type="button" class="changeDiscipline" id="change-topics-btn">Elegir otro tema</button>
         </div>
     </div>
-          
 
-    <div class="question_results">
-        <!-- Question results will be inserted here -->
-    </div>
+    <script src="js/questions.js"></script>
+    <script>
+        (function () {
+            "use strict";
 
-    <div class="buttons">
-        <button class="quit" href="">INTENTAR 10 MÁS!</button>
-        <button class="changeDiscipline" href="">ELEGIR OTRA MATERIA</button>
-    </div>
-</div>
+            var DISCIPLINES = [
+                "Medicina Familiar",
+                "Psicología Médica",
+                "Salud Mental"
+            ];
 
+            var MEDICINA_FAMILIAR_SYSTEMS = [
+                {
+                    system: "Cardiovascular",
+                    topics: [
+                        "Hipertensión arterial e hipotensión ortostática",
+                        "Riesgo cardiovascular global y prevención",
+                        "Cardiopatía isquémica y angina estable",
+                        "Patología arterial periférica",
+                        "Tromboflebitis superficial"
+                    ]
+                },
+                {
+                    system: "Respiratorio",
+                    topics: [
+                        "Infecciones respiratorias altas (Resfrío y faringitis)",
+                        "Neumonía aguda comunitaria e IRA baja",
+                        "Asma",
+                        "EPOC",
+                        "Tabaquismo y cesación tabáquica"
+                    ]
+                },
+                {
+                    system: "Renal y Urológico",
+                    topics: [
+                        "Infección del tracto urinario (Cistitis y pielonefritis)",
+                        "Litiasis renal y cólico nefrítico",
+                        "Enfermedad renal crónica",
+                        "Hiperplasia prostática benigna"
+                    ]
+                },
+                {
+                    system: "Endocrino y Metabólico",
+                    topics: [
+                        "Diabetes Mellitus",
+                        "Distiroidismos e hipertiroidismo"
+                    ]
+                },
+                {
+                    system: "Gastrointestinal",
+                    topics: [
+                        "Dispepsia y síndrome de intestino irritable"
+                    ]
+                },
+                {
+                    system: "Hematológico",
+                    topics: [
+                        "Anemias y anemia ferropénica"
+                    ]
+                },
+                {
+                    system: "Neurológico",
+                    topics: [
+                        "Cefalea y migraña"
+                    ]
+                },
+                {
+                    system: "Osteoarticular",
+                    topics: [
+                        "Lumbalgia aguda",
+                        "Hombro doloroso y capsulitis adhesiva",
+                        "Patología de rodilla y gonartrosis"
+                    ]
+                },
+                {
+                    system: "Dermatología",
+                    topics: [
+                        "Acné",
+                        "Dermatitis de contacto",
+                        "Micosis superficiales (Pitiriasis versicolor e intertrigo)",
+                        "Psoriasis"
+                    ]
+                },
+                {
+                    system: "Oftalmología",
+                    topics: [
+                        "Agudeza visual, Snellen y ambliopía",
+                        "Ojo rojo y patología palpebral (Orzuelo y chalazión)",
+                        "Urgencias oftalmológicas y uveítis anterior"
+                    ]
+                },
+                {
+                    system: "Salud Sexual, Reproductiva e ITS",
+                    topics: [
+                        "Sífilis, tricomoniasis e ITS",
+                        "Tamizaje de cáncer de cuello uterino y mama",
+                        "Diversidad sexual y terapia hormonal"
+                    ]
+                },
+                {
+                    system: "Ciclo Vital, Prevención y Abordaje Integral",
+                    topics: [
+                        "Promoción de la salud y niveles de prevención",
+                        "Control en salud (adolescente y adulto)",
+                        "Adulto mayor, valoración geriátrica y síndromes",
+                        "Discapacidad y accesibilidad",
+                        "Familia, salud mental y violencia en el PNA"
+                    ]
+                }
+            ];
 
-    <!-- Inside this JavaScript file I've inserted Questions and Options only    -->
-    <script  src="js/questions.js"></script>
-    
+            var MODULE_TOPICS_ORDER = {
+                "Psicología Médica": [
+                    "Comunicación de malas noticias",
+                    "Comunicación terapéutica y en el ámbito quirúrgico",
+                    "Toma de decisiones compartidas",
+                    "Adherencia terapéutica",
+                    "Entrevista motivacional y modelo transteórico",
+                    "Dolor (semiología, dimensiones y dolor crónico)",
+                    "Psicoprofilaxis y ansiedad posquirúrgica",
+                    "Cuidados espirituales y duelo",
+                    "Desgaste por empatía y Síndrome de Burnout"
+                ],
+                "Salud Mental": [
+                    "Familia y configuraciones familiares",
+                    "Migración y salud mental",
+                    "Adolescencia y subjetividad",
+                    "Trastornos de ansiedad y pánico",
+                    "Depresión (adolescencia y adulto mayor)",
+                    "Adulto mayor (maltrato y suicidio)",
+                    "Consumo problemático de sustancias",
+                    "Violencia basada en género y doméstica"
+                ]
+            };
 
-    <!-- Inside this JavaScript file I've coded all Quiz Codes -->
-    <script src="js/script.js"></script>
+            var STORAGE_KEY = "medquizz_prefs_vanilla_v1";
+            var bank = Array.isArray(window.questions) ? window.questions : (typeof questions !== "undefined" ? questions : []);
 
+            var state = {
+                activeView: "setup",
+                selectedDisciplines: ["Medicina Familiar"],
+                selectedTopics: [],
+                quizOrder: "ordered",
+                topicFilter: "",
+                collapsedSystems: {},
+                sessionQuestions: [],
+                currentIndex: 0,
+                selectedAnswers: {}
+            };
+
+            function topicKey(discipline, topic) {
+                return discipline + "::" + topic;
+            }
+
+            function normalizeText(value) {
+                return String(value || "").replace(/\s+/g, " ").trim();
+            }
+
+            function splitHtmlParagraphs(raw) {
+                return String(raw || "")
+                    .replace(/<\/?br\s*\/?>/gi, "\n")
+                    .split(/\n+/)
+                    .map(function (line) {
+                        return line.replace(/<[^>]+>/g, "").trim();
+                    })
+                    .filter(Boolean);
+            }
+
+            function loadPrefs() {
+                try {
+                    var raw = window.localStorage.getItem(STORAGE_KEY);
+                    if (!raw) return;
+                    var parsed = JSON.parse(raw);
+                    if (Array.isArray(parsed.selectedDisciplines)) {
+                        state.selectedDisciplines = parsed.selectedDisciplines.filter(function (d) {
+                            return DISCIPLINES.indexOf(d) !== -1;
+                        });
+                    }
+                    if (Array.isArray(parsed.selectedTopics)) {
+                        state.selectedTopics = parsed.selectedTopics.filter(function (t) {
+                            return typeof t === "string" && state.selectedDisciplines.some(function (d) {
+                                return t.indexOf(d + "::") === 0;
+                            });
+                        });
+                    }
+                    if (parsed.quizOrder === "random" || parsed.quizOrder === "ordered") {
+                        state.quizOrder = parsed.quizOrder;
+                    }
+                } catch (e) {
+                    // Ignorar errores de almacenamiento local
+                }
+            }
+
+            function savePrefs() {
+                try {
+                    window.localStorage.setItem(STORAGE_KEY, JSON.stringify({
+                        selectedDisciplines: state.selectedDisciplines,
+                        selectedTopics: state.selectedTopics,
+                        quizOrder: state.quizOrder
+                    }));
+                } catch (e) {
+                    // Ignorar errores de almacenamiento local
+                }
+            }
+
+            // Precalcular conteos
+            var disciplineCounts = {};
+            var topicCounts = {};
+            DISCIPLINES.forEach(function (d) { disciplineCounts[d] = 0; });
+            bank.forEach(function (q) {
+                if (disciplineCounts[q.discipline] !== undefined) {
+                    disciplineCounts[q.discipline] += 1;
+                }
+                var k = topicKey(q.discipline, q.TEMA);
+                topicCounts[k] = (topicCounts[k] || 0) + 1;
+            });
+
+            // Orden lógico de preguntas
+            var mfSystemRank = {};
+            var mfTopicRank = {};
+            MEDICINA_FAMILIAR_SYSTEMS.forEach(function (g, sIdx) {
+                mfSystemRank[g.system] = sIdx;
+                g.topics.forEach(function (t, tIdx) {
+                    mfTopicRank[t] = tIdx;
+                });
+            });
+
+            function sortLogical(list) {
+                return list.slice().sort(function (a, b) {
+                    var da = DISCIPLINES.indexOf(a.discipline);
+                    var db = DISCIPLINES.indexOf(b.discipline);
+                    if (da !== db) return da - db;
+
+                    if (a.discipline === "Medicina Familiar") {
+                        var sa = mfSystemRank[a.SISTEMA] !== undefined ? mfSystemRank[a.SISTEMA] : 99;
+                        var sb = mfSystemRank[b.SISTEMA] !== undefined ? mfSystemRank[b.SISTEMA] : 99;
+                        if (sa !== sb) return sa - sb;
+                        var ta = mfTopicRank[a.TEMA] !== undefined ? mfTopicRank[a.TEMA] : 99;
+                        var tb = mfTopicRank[b.TEMA] !== undefined ? mfTopicRank[b.TEMA] : 99;
+                        if (ta !== tb) return ta - tb;
+                    } else {
+                        var orderList = MODULE_TOPICS_ORDER[a.discipline] || [];
+                        var oa = orderList.indexOf(a.TEMA);
+                        var ob = orderList.indexOf(b.TEMA);
+                        if (oa !== ob) return (oa === -1 ? 99 : oa) - (ob === -1 ? 99 : ob);
+                    }
+                    return (a.id || a.numb) - (b.id || b.numb);
+                });
+            }
+
+            function shuffleArray(list) {
+                var arr = list.slice();
+                for (var i = arr.length - 1; i > 0; i -= 1) {
+                    var j = Math.floor(Math.random() * (i + 1));
+                    var tmp = arr[i];
+                    arr[i] = arr[j];
+                    arr[j] = tmp;
+                }
+                return arr;
+            }
+
+            function prepareQuestions(list) {
+                return state.quizOrder === "random" ? shuffleArray(list) : sortLogical(list);
+            }
+
+            function getMatchingQuestions() {
+                if (state.selectedDisciplines.length === 0) return [];
+                var activeTopics = state.selectedTopics.filter(function (k) {
+                    return state.selectedDisciplines.some(function (d) {
+                        return k.indexOf(d + "::") === 0;
+                    });
+                });
+                return bank.filter(function (q) {
+                    if (state.selectedDisciplines.indexOf(q.discipline) === -1) return false;
+                    if (activeTopics.length === 0) return true;
+                    return activeTopics.indexOf(topicKey(q.discipline, q.TEMA)) !== -1;
+                });
+            }
+
+            // Referencias DOM
+            var setupBox = document.getElementById("setup-box");
+            var quizBox = document.getElementById("quiz-box");
+            var footerNav = document.getElementById("footer-nav");
+            var resultBox = document.getElementById("result-box");
+            var navSetupBtn = document.getElementById("nav-setup-btn");
+            var navAllBtn = document.getElementById("nav-all-btn");
+            var brandHomeBtn = document.getElementById("brand-home-btn");
+
+            var selectAllModulesBtn = document.getElementById("select-all-modules-btn");
+            var disciplineGrid = document.getElementById("discipline-grid");
+            var topicOptionsEl = document.getElementById("topic-options");
+            var topicFilterInput = document.getElementById("topic-filter-input");
+            var clearTopicsBtn = document.getElementById("clear-topics-btn");
+            var topicSelectionHint = document.getElementById("topic-selection-hint");
+            var orderRandomBtn = document.getElementById("order-random-btn");
+            var orderLogicalBtn = document.getElementById("order-logical-btn");
+            var matchingSummaryEl = document.getElementById("matching-summary");
+            var startQuizBtn = document.getElementById("start-quiz-btn");
+
+            var quizMetaBar = document.getElementById("quiz-meta-bar");
+            var vignetteBox = document.getElementById("vignette-box");
+            var vignetteToggleBtn = document.getElementById("vignette-toggle-btn");
+            var vignetteToggleIcon = document.getElementById("vignette-toggle-icon");
+            var vignetteBody = document.getElementById("vignette-body");
+            var queText = document.getElementById("que-text");
+            var anuladaNotice = document.getElementById("anulada-notice");
+            var optionList = document.getElementById("option-list");
+            var commentSection = document.getElementById("comment_section");
+            var prevBtn = document.getElementById("prev-btn");
+            var nextBtn = document.getElementById("next-btn");
+            var totalQueEl = document.getElementById("total-que");
+
+            var resultCircle = document.getElementById("result-circle");
+            var resultPct = document.getElementById("result-pct");
+            var resultSub = document.getElementById("result-sub");
+            var scoreText = document.getElementById("score-text");
+            var questionResultsEl = document.getElementById("question-results");
+            var retryBtn = document.getElementById("retry-btn");
+            var changeTopicsBtn = document.getElementById("change-topics-btn");
+
+            var searchWrap = document.getElementById("search-wrap");
+            var searchInput = document.getElementById("search-input");
+            var searchResults = document.getElementById("search-results");
+
+            function switchView(view) {
+                state.activeView = view;
+                setupBox.classList.toggle("activeInfo", view === "setup");
+                quizBox.classList.toggle("activeQuiz", view === "quiz");
+                footerNav.classList.toggle("activeNav", view === "quiz");
+                resultBox.classList.toggle("activeResult", view === "result");
+                navSetupBtn.classList.toggle("is-active", view === "setup");
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            }
+
+            function renderModuleCountsAndChecks() {
+                DISCIPLINES.forEach(function (d) {
+                    var el = document.querySelector('[data-disc-count="' + d + '"]');
+                    if (el) el.textContent = (disciplineCounts[d] || 0) + " preguntas";
+                });
+                var checkboxes = disciplineGrid.querySelectorAll('input[name="discipline"]');
+                checkboxes.forEach(function (cb) {
+                    cb.checked = state.selectedDisciplines.indexOf(cb.value) !== -1;
+                });
+                selectAllModulesBtn.textContent =
+                    state.selectedDisciplines.length === DISCIPLINES.length
+                        ? "Todos seleccionados"
+                        : "Seleccionar los 3 módulos";
+            }
+
+            function createTopicCheckbox(discipline, topic) {
+                var key = topicKey(discipline, topic);
+                var count = topicCounts[key] || 0;
+                var label = document.createElement("label");
+                label.className = "topic_card_label";
+
+                var input = document.createElement("input");
+                input.type = "checkbox";
+                input.checked = state.selectedTopics.indexOf(key) !== -1;
+                input.addEventListener("change", function () {
+                    toggleTopic(key);
+                });
+
+                var nameSpan = document.createElement("span");
+                nameSpan.className = "topic_name";
+                nameSpan.textContent = topic;
+
+                var countSpan = document.createElement("span");
+                countSpan.className = "topic_q_count";
+                countSpan.textContent = String(count);
+
+                label.appendChild(input);
+                label.appendChild(nameSpan);
+                label.appendChild(countSpan);
+                return label;
+            }
+
+            function renderSetupTopics() {
+                renderModuleCountsAndChecks();
+
+                topicSelectionHint.textContent =
+                    state.selectedTopics.length > 0
+                        ? state.selectedTopics.length + (state.selectedTopics.length === 1 ? " tema seleccionado" : " temas seleccionados")
+                        : "Ninguno marcado: se incluirán todas las preguntas de los módulos elegidos.";
+
+                clearTopicsBtn.hidden = state.selectedTopics.length === 0;
+                topicFilterInput.disabled = state.selectedDisciplines.length === 0;
+
+                orderRandomBtn.classList.toggle("is-active", state.quizOrder === "random");
+                orderLogicalBtn.classList.toggle("is-active", state.quizOrder === "ordered");
+
+                var matching = getMatchingQuestions();
+                matchingSummaryEl.innerHTML = "";
+                var strong = document.createElement("strong");
+                strong.textContent = String(matching.length);
+                matchingSummaryEl.appendChild(strong);
+                matchingSummaryEl.appendChild(
+                    document.createTextNode(
+                        (matching.length === 1 ? " pregunta lista" : " preguntas listas") + " · " + bank.length + " en total"
+                    )
+                );
+                startQuizBtn.disabled = matching.length === 0;
+
+                topicOptionsEl.innerHTML = "";
+
+                if (state.selectedDisciplines.length === 0) {
+                    var emptyP = document.createElement("p");
+                    emptyP.className = "empty_topics_box";
+                    emptyP.textContent = "Seleccioná al menos un módulo arriba para ver los temas disponibles.";
+                    topicOptionsEl.appendChild(emptyP);
+                    return;
+                }
+
+                var filter = state.topicFilter.trim().toLowerCase();
+
+                // 1. Medicina Familiar agrupada por sistemas en orden lógico
+                if (state.selectedDisciplines.indexOf("Medicina Familiar") !== -1) {
+                    var mfWrap = document.createElement("div");
+
+                    var filteredGroups = MEDICINA_FAMILIAR_SYSTEMS.map(function (group) {
+                        var systemMatches = !filter || group.system.toLowerCase().indexOf(filter) !== -1;
+                        var visibleTopics = group.topics.filter(function (topic) {
+                            var count = topicCounts[topicKey("Medicina Familiar", topic)] || 0;
+                            if (count === 0) return false;
+                            if (!filter || systemMatches) return true;
+                            return topic.toLowerCase().indexOf(filter) !== -1;
+                        });
+                        return { system: group.system, topics: visibleTopics };
+                    }).filter(function (g) {
+                        return g.topics.length > 0;
+                    });
+
+                    var mfHeader = document.createElement("div");
+                    mfHeader.className = "module_block_header";
+
+                    var mfTitle = document.createElement("h4");
+                    mfTitle.className = "module_block_title";
+                    mfTitle.textContent = "Medicina Familiar · Por sistema";
+                    var mfMeta = document.createElement("span");
+                    mfMeta.className = "module_block_meta tabular-nums";
+                    mfMeta.textContent = "· " + filteredGroups.length + " sistemas";
+                    mfTitle.appendChild(mfMeta);
+                    mfHeader.appendChild(mfTitle);
+
+                    var anyCollapsed = MEDICINA_FAMILIAR_SYSTEMS.some(function (g) {
+                        return Boolean(state.collapsedSystems[g.system]);
+                    });
+                    var expandBtn = document.createElement("button");
+                    expandBtn.type = "button";
+                    expandBtn.className = "text_action_btn";
+                    expandBtn.textContent = anyCollapsed ? "Expandir todos" : "Contraer todos";
+                    expandBtn.addEventListener("click", function () {
+                        if (anyCollapsed) {
+                            state.collapsedSystems = {};
+                        } else {
+                            MEDICINA_FAMILIAR_SYSTEMS.forEach(function (g) {
+                                state.collapsedSystems[g.system] = true;
+                            });
+                        }
+                        renderSetupTopics();
+                    });
+                    mfHeader.appendChild(expandBtn);
+                    mfWrap.appendChild(mfHeader);
+
+                    if (filteredGroups.length === 0) {
+                        var noMatch = document.createElement("p");
+                        noMatch.className = "topic_hint";
+                        noMatch.textContent = "No hay sistemas o temas de Medicina Familiar que coincidan con «" + state.topicFilter + "».";
+                        mfWrap.appendChild(noMatch);
+                    } else {
+                        var systemsList = document.createElement("div");
+                        systemsList.className = "systems_list";
+
+                        filteredGroups.forEach(function (group) {
+                            var groupKeys = group.topics.map(function (t) {
+                                return topicKey("Medicina Familiar", t);
+                            });
+                            var selectedCount = groupKeys.filter(function (k) {
+                                return state.selectedTopics.indexOf(k) !== -1;
+                            }).length;
+                            var allSelected = groupKeys.length > 0 && selectedCount === groupKeys.length;
+                            var groupQCount = groupKeys.reduce(function (acc, k) {
+                                return acc + (topicCounts[k] || 0);
+                            }, 0);
+                            var isCollapsed = Boolean(state.collapsedSystems[group.system]) && !filter;
+
+                            var groupEl = document.createElement("div");
+                            groupEl.className = "system_group" + (isCollapsed ? " is-collapsed" : "");
+
+                            var sysHeader = document.createElement("div");
+                            sysHeader.className = "system_header";
+
+                            var toggleBtn = document.createElement("button");
+                            toggleBtn.type = "button";
+                            toggleBtn.className = "system_toggle_btn";
+                            toggleBtn.setAttribute("aria-expanded", String(!isCollapsed));
+
+                            var chevron = document.createElement("span");
+                            chevron.className = "system_chevron";
+                            chevron.setAttribute("aria-hidden", "true");
+                            chevron.textContent = "▼";
+
+                            var sysName = document.createElement("span");
+                            sysName.textContent = group.system;
+
+                            var sysCounts = document.createElement("span");
+                            sysCounts.className = "system_counts";
+                            sysCounts.textContent = "· " + group.topics.length + (group.topics.length === 1 ? " tema" : " temas") + " · " + groupQCount + " preguntas";
+
+                            toggleBtn.appendChild(chevron);
+                            toggleBtn.appendChild(sysName);
+                            toggleBtn.appendChild(sysCounts);
+                            toggleBtn.addEventListener("click", function () {
+                                state.collapsedSystems[group.system] = !state.collapsedSystems[group.system];
+                                renderSetupTopics();
+                            });
+
+                            var selectSysBtn = document.createElement("button");
+                            selectSysBtn.type = "button";
+                            selectSysBtn.className = "system_select_btn";
+                            selectSysBtn.textContent = allSelected ? "✓ Quitar sistema" : (selectedCount > 0 ? "− Completar sistema" : "Elegir sistema");
+                            selectSysBtn.addEventListener("click", function () {
+                                toggleTopicsBatch(groupKeys, !allSelected);
+                            });
+
+                            sysHeader.appendChild(toggleBtn);
+                            sysHeader.appendChild(selectSysBtn);
+                            groupEl.appendChild(sysHeader);
+
+                            var grid = document.createElement("div");
+                            grid.className = "system_topics_grid";
+                            group.topics.forEach(function (topic) {
+                                grid.appendChild(createTopicCheckbox("Medicina Familiar", topic));
+                            });
+                            groupEl.appendChild(grid);
+                            systemsList.appendChild(groupEl);
+                        });
+
+                        mfWrap.appendChild(systemsList);
+                    }
+
+                    topicOptionsEl.appendChild(mfWrap);
+                }
+
+                // 2. Psicología Médica y Salud Mental
+                ["Psicología Médica", "Salud Mental"].forEach(function (modName) {
+                    if (state.selectedDisciplines.indexOf(modName) === -1) return;
+                    var orderedTopics = (MODULE_TOPICS_ORDER[modName] || []).filter(function (topic) {
+                        var count = topicCounts[topicKey(modName, topic)] || 0;
+                        if (count === 0) return false;
+                        if (!filter) return true;
+                        return modName.toLowerCase().indexOf(filter) !== -1 || topic.toLowerCase().indexOf(filter) !== -1;
+                    });
+                    if (orderedTopics.length === 0) return;
+
+                    var modSection = document.createElement("div");
+                    modSection.className = "other_module_section";
+
+                    var modHeader = document.createElement("div");
+                    modHeader.className = "module_block_header";
+
+                    var modTitle = document.createElement("h4");
+                    modTitle.className = "module_block_title";
+                    modTitle.textContent = modName;
+                    modHeader.appendChild(modTitle);
+
+                    var modKeys = orderedTopics.map(function (t) {
+                        return topicKey(modName, t);
+                    });
+                    var allModSelected = modKeys.every(function (k) {
+                        return state.selectedTopics.indexOf(k) !== -1;
+                    });
+
+                    var modBtn = document.createElement("button");
+                    modBtn.type = "button";
+                    modBtn.className = "text_action_btn";
+                    modBtn.textContent = allModSelected ? "Quitar módulo" : "Elegir todos los temas";
+                    modBtn.addEventListener("click", function () {
+                        toggleTopicsBatch(modKeys, !allModSelected);
+                    });
+                    modHeader.appendChild(modBtn);
+                    modSection.appendChild(modHeader);
+
+                    var modGrid = document.createElement("div");
+                    modGrid.className = "module_topics_grid";
+                    orderedTopics.forEach(function (topic) {
+                        modGrid.appendChild(createTopicCheckbox(modName, topic));
+                    });
+                    modSection.appendChild(modGrid);
+
+                    topicOptionsEl.appendChild(modSection);
+                });
+            }
+
+            function toggleTopic(key) {
+                var idx = state.selectedTopics.indexOf(key);
+                if (idx === -1) {
+                    state.selectedTopics.push(key);
+                } else {
+                    state.selectedTopics.splice(idx, 1);
+                }
+                savePrefs();
+                renderSetupTopics();
+            }
+
+            function toggleTopicsBatch(keys, select) {
+                keys.forEach(function (k) {
+                    var idx = state.selectedTopics.indexOf(k);
+                    if (select && idx === -1) {
+                        state.selectedTopics.push(k);
+                    } else if (!select && idx !== -1) {
+                        state.selectedTopics.splice(idx, 1);
+                    }
+                });
+                savePrefs();
+                renderSetupTopics();
+            }
+
+            function renderCurrentQuestion() {
+                var q = state.sessionQuestions[state.currentIndex];
+                if (!q) return;
+
+                // Barra de metadatos limpia con separadores ·
+                quizMetaBar.innerHTML = "";
+                var pathDiv = document.createElement("div");
+                pathDiv.className = "info_preg_path";
+
+                var discSpan = document.createElement("span");
+                discSpan.className = "info_preg_disc";
+                discSpan.textContent = q.discipline;
+                pathDiv.appendChild(discSpan);
+
+                if (q.SISTEMA) {
+                    pathDiv.appendChild(document.createTextNode(" · "));
+                    var sysSpan = document.createElement("span");
+                    sysSpan.className = "info_preg_sys";
+                    sysSpan.textContent = q.SISTEMA;
+                    pathDiv.appendChild(sysSpan);
+                }
+
+                pathDiv.appendChild(document.createTextNode(" · " + q.TEMA));
+                if (q.infoQuesto) {
+                    pathDiv.appendChild(document.createTextNode(" · " + q.infoQuesto));
+                }
+
+                var exitBtn = document.createElement("button");
+                exitBtn.type = "button";
+                exitBtn.className = "exit_quiz_btn";
+                exitBtn.textContent = "Cambiar temas";
+                exitBtn.addEventListener("click", function () {
+                    switchView("setup");
+                });
+
+                quizMetaBar.appendChild(pathDiv);
+                quizMetaBar.appendChild(exitBtn);
+
+                // Viñeta opcional colapsable
+                if (q.vignetteContext) {
+                    vignetteBox.hidden = false;
+                    vignetteBody.innerHTML = "";
+                    splitHtmlParagraphs(q.vignetteContext).forEach(function (line) {
+                        var p = document.createElement("p");
+                        p.textContent = line;
+                        vignetteBody.appendChild(p);
+                    });
+                    vignetteBody.hidden = true;
+                    vignetteToggleBtn.setAttribute("aria-expanded", "false");
+                    vignetteToggleIcon.textContent = "+";
+                } else {
+                    vignetteBox.hidden = true;
+                }
+
+                // Enunciado seguro por párrafos
+                queText.innerHTML = "";
+                splitHtmlParagraphs(q.question).forEach(function (line) {
+                    var p = document.createElement("p");
+                    p.textContent = line;
+                    queText.appendChild(p);
+                });
+
+                var correctArr = Array.isArray(q.answer) ? q.answer : (q.answer ? [q.answer] : []);
+                var normalizedCorrect = {};
+                correctArr.forEach(function (ans) {
+                    normalizedCorrect[normalizeText(ans)] = true;
+                });
+                var isAnulada = Boolean(q.isAnulada || correctArr.length === 0);
+                anuladaNotice.hidden = !isAnulada;
+
+                var qId = q.id || q.numb;
+                var userSelection = state.selectedAnswers[qId];
+                var hasAnswered = Boolean(userSelection);
+
+                // Opciones
+                optionList.innerHTML = "";
+                q.options.forEach(function (opt) {
+                    var btn = document.createElement("button");
+                    btn.type = "button";
+                    btn.className = "option";
+                    btn.setAttribute("role", "radio");
+
+                    var normOpt = normalizeText(opt);
+                    var isSelected = hasAnswered && normalizeText(userSelection) === normOpt;
+                    var isCorrectOpt = Boolean(normalizedCorrect[normOpt]);
+                    btn.setAttribute("aria-checked", String(isSelected));
+
+                    if (hasAnswered) {
+                        btn.classList.add("disabled");
+                        btn.disabled = true;
+                        if (isSelected) btn.classList.add("selected");
+                        if (isCorrectOpt) {
+                            btn.classList.add("correct");
+                        } else if (isSelected && !isAnulada) {
+                            btn.classList.add("incorrect");
+                        }
+                    }
+
+                    var optText = document.createElement("span");
+                    optText.textContent = opt;
+                    btn.appendChild(optText);
+
+                    if (hasAnswered && (isCorrectOpt || (isSelected && !isAnulada))) {
+                        var statusWrap = document.createElement("span");
+                        statusWrap.className = "option_status";
+
+                        var iconSpan = document.createElement("span");
+                        iconSpan.className = "icon " + (isCorrectOpt ? "tick" : "cross");
+                        iconSpan.textContent = isCorrectOpt ? "✓" : "✕";
+
+                        var labelSpan = document.createElement("span");
+                        labelSpan.textContent = isCorrectOpt ? "Correcta" : "Incorrecta";
+
+                        statusWrap.appendChild(iconSpan);
+                        statusWrap.appendChild(labelSpan);
+                        btn.appendChild(statusWrap);
+                    }
+
+                    btn.addEventListener("click", function () {
+                        if (state.selectedAnswers[qId]) return;
+                        state.selectedAnswers[qId] = opt;
+                        renderCurrentQuestion();
+                    });
+
+                    optionList.appendChild(btn);
+                });
+
+                // Explicación clínica
+                if ((hasAnswered || isAnulada) && q.comment) {
+                    commentSection.innerHTML = "";
+                    var lbl = document.createElement("p");
+                    lbl.className = "comment_label";
+                    lbl.textContent = "Explicación clínica";
+                    var body = document.createElement("p");
+                    body.className = "comment_body";
+                    body.textContent = q.comment;
+                    commentSection.appendChild(lbl);
+                    commentSection.appendChild(body);
+                    commentSection.classList.add("show");
+                } else {
+                    commentSection.classList.remove("show");
+                    commentSection.innerHTML = "";
+                }
+
+                // Navegación inferior
+                prevBtn.disabled = state.currentIndex === 0;
+                totalQueEl.innerHTML = "";
+                totalQueEl.appendChild(document.createTextNode("Pregunta "));
+                var strongIdx = document.createElement("strong");
+                strongIdx.textContent = String(state.currentIndex + 1);
+                totalQueEl.appendChild(strongIdx);
+                totalQueEl.appendChild(document.createTextNode(" de "));
+                var strongTot = document.createElement("strong");
+                strongTot.textContent = String(state.sessionQuestions.length);
+                totalQueEl.appendChild(strongTot);
+
+                var isLast = state.currentIndex === state.sessionQuestions.length - 1;
+                nextBtn.textContent = isLast ? "Finalizar ✓" : "Siguiente →";
+            }
+
+            function renderResults() {
+                var gradable = state.sessionQuestions.filter(function (q) {
+                    var ans = Array.isArray(q.answer) ? q.answer : (q.answer ? [q.answer] : []);
+                    return !q.isAnulada && ans.length > 0;
+                });
+
+                var correctCount = 0;
+                var answeredCount = 0;
+
+                gradable.forEach(function (q) {
+                    var qId = q.id || q.numb;
+                    var sel = state.selectedAnswers[qId];
+                    if (sel) {
+                        answeredCount += 1;
+                        var ans = Array.isArray(q.answer) ? q.answer : [q.answer];
+                        var isRight = ans.some(function (a) {
+                            return normalizeText(a) === normalizeText(sel);
+                        });
+                        if (isRight) correctCount += 1;
+                    }
+                });
+
+                var totalGradable = gradable.length;
+                var pct = totalGradable > 0 ? Math.round((correctCount / totalGradable) * 100) : 0;
+                var ringColor = pct >= 70 ? "#047857" : pct >= 50 ? "#1d4ed8" : "#be123c";
+
+                resultCircle.style.setProperty("--percentage", pct + "%");
+                resultCircle.style.setProperty("--ring-color", ringColor);
+                resultPct.textContent = pct + "%";
+                resultSub.textContent = correctCount + " / " + totalGradable + " correctas";
+
+                scoreText.innerHTML = "";
+                scoreText.appendChild(document.createTextNode("Respondidas: "));
+                var sAns = document.createElement("strong");
+                sAns.textContent = String(answeredCount);
+                scoreText.appendChild(sAns);
+                scoreText.appendChild(document.createTextNode(" de "));
+                var sTot = document.createElement("strong");
+                sTot.textContent = String(totalGradable);
+                scoreText.appendChild(sTot);
+
+                questionResultsEl.innerHTML = "";
+
+                DISCIPLINES.forEach(function (disc) {
+                    var items = [];
+                    state.sessionQuestions.forEach(function (q, idx) {
+                        if (q.discipline === disc) {
+                            items.push({ q: q, idx: idx });
+                        }
+                    });
+                    if (items.length === 0) return;
+
+                    var container = document.createElement("div");
+                    container.className = "discipline_container";
+
+                    var h4 = document.createElement("h4");
+                    h4.textContent = disc + " · " + items.length;
+                    container.appendChild(h4);
+
+                    var grid = document.createElement("div");
+                    grid.className = "question_grid";
+
+                    items.forEach(function (item) {
+                        var q = item.q;
+                        var idx = item.idx;
+                        var qId = q.id || q.numb;
+                        var sel = state.selectedAnswers[qId];
+                        var ans = Array.isArray(q.answer) ? q.answer : (q.answer ? [q.answer] : []);
+
+                        var boxBtn = document.createElement("button");
+                        boxBtn.type = "button";
+                        boxBtn.className = "question_box";
+                        boxBtn.textContent = String(idx + 1);
+
+                        var statusText = "Sin responder";
+                        if (q.isAnulada || ans.length === 0) {
+                            boxBtn.classList.add("is-anulada");
+                            statusText = "Anulada";
+                        } else if (sel) {
+                            var isOk = ans.some(function (a) {
+                                return normalizeText(a) === normalizeText(sel);
+                            });
+                            if (isOk) {
+                                boxBtn.classList.add("is-correct");
+                                statusText = "Correcta";
+                            } else {
+                                boxBtn.classList.add("is-incorrect");
+                                statusText = "Incorrecta";
+                            }
+                        } else {
+                            boxBtn.classList.add("is-unanswered");
+                        }
+
+                        boxBtn.title = "Pregunta " + (idx + 1) + " · " + q.TEMA + " (" + statusText + ")";
+                        boxBtn.addEventListener("click", function () {
+                            state.currentIndex = idx;
+                            switchView("quiz");
+                            renderCurrentQuestion();
+                        });
+
+                        grid.appendChild(boxBtn);
+                    });
+
+                    container.appendChild(grid);
+                    questionResultsEl.appendChild(container);
+                });
+            }
+
+            function launchQuiz(list) {
+                if (!list || list.length === 0) return;
+                state.sessionQuestions = list;
+                state.selectedAnswers = {};
+                state.currentIndex = 0;
+                switchView("quiz");
+                renderCurrentQuestion();
+            }
+
+            // Eventos de Setup
+            disciplineGrid.addEventListener("change", function (e) {
+                var target = e.target;
+                if (!target || target.name !== "discipline") return;
+                var val = target.value;
+                if (target.checked) {
+                    if (state.selectedDisciplines.indexOf(val) === -1) {
+                        state.selectedDisciplines.push(val);
+                    }
+                } else {
+                    state.selectedDisciplines = state.selectedDisciplines.filter(function (d) {
+                        return d !== val;
+                    });
+                    state.selectedTopics = state.selectedTopics.filter(function (k) {
+                        return k.indexOf(val + "::") !== 0;
+                    });
+                }
+                savePrefs();
+                renderSetupTopics();
+            });
+
+            selectAllModulesBtn.addEventListener("click", function () {
+                if (state.selectedDisciplines.length === DISCIPLINES.length) return;
+                state.selectedDisciplines = DISCIPLINES.slice();
+                savePrefs();
+                renderSetupTopics();
+            });
+
+            topicFilterInput.addEventListener("input", function (e) {
+                state.topicFilter = e.target.value;
+                renderSetupTopics();
+            });
+
+            clearTopicsBtn.addEventListener("click", function () {
+                state.selectedTopics = [];
+                savePrefs();
+                renderSetupTopics();
+            });
+
+            orderRandomBtn.addEventListener("click", function () {
+                state.quizOrder = "random";
+                savePrefs();
+                renderSetupTopics();
+            });
+
+            orderLogicalBtn.addEventListener("click", function () {
+                state.quizOrder = "ordered";
+                savePrefs();
+                renderSetupTopics();
+            });
+
+            startQuizBtn.addEventListener("click", function () {
+                launchQuiz(prepareQuestions(getMatchingQuestions()));
+            });
+
+            // Eventos Header y Buscador
+            brandHomeBtn.addEventListener("click", function () {
+                switchView("setup");
+            });
+
+            navSetupBtn.addEventListener("click", function () {
+                switchView("setup");
+            });
+
+            navAllBtn.addEventListener("click", function () {
+                launchQuiz(prepareQuestions(bank));
+            });
+
+            function renderSearchDropdown() {
+                var qText = normalizeText(searchInput.value).toLowerCase();
+                if (qText.length < 2) {
+                    searchResults.classList.remove("open");
+                    searchResults.innerHTML = "";
+                    return;
+                }
+
+                var matches = bank.filter(function (item) {
+                    var hay = normalizeText(
+                        item.discipline + " " + (item.SISTEMA || "") + " " + item.TEMA + " " +
+                        String(item.question || "").replace(/<[^>]+>/g, " ") + " " +
+                        (item.options || []).join(" ") + " " + (item.comment || "")
+                    ).toLowerCase();
+                    return hay.indexOf(qText) !== -1;
+                }).slice(0, 12);
+
+                searchResults.innerHTML = "";
+                if (matches.length === 0) {
+                    var empty = document.createElement("p");
+                    empty.className = "search_empty";
+                    empty.textContent = "No se encontraron preguntas para «" + searchInput.value + "».";
+                    searchResults.appendChild(empty);
+                } else {
+                    matches.forEach(function (match) {
+                        var btn = document.createElement("button");
+                        btn.type = "button";
+                        btn.className = "result-item";
+
+                        var meta = document.createElement("div");
+                        meta.className = "result-meta";
+                        meta.textContent = match.discipline + (match.SISTEMA ? " · " + match.SISTEMA : "") + " · " + match.TEMA;
+
+                        var prev = document.createElement("div");
+                        prev.className = "result-preview";
+                        prev.textContent = splitHtmlParagraphs(match.question).join(" ");
+
+                        btn.appendChild(meta);
+                        btn.appendChild(prev);
+                        btn.addEventListener("click", function () {
+                            searchResults.classList.remove("open");
+                            var others = sortLogical(bank.filter(function (x) {
+                                return (x.id || x.numb) !== (match.id || match.numb) &&
+                                    x.discipline === match.discipline &&
+                                    x.TEMA === match.TEMA;
+                            }));
+                            launchQuiz([match].concat(others));
+                        });
+                        searchResults.appendChild(btn);
+                    });
+                }
+                searchResults.classList.add("open");
+            }
+
+            searchInput.addEventListener("input", renderSearchDropdown);
+            searchInput.addEventListener("focus", renderSearchDropdown);
+            document.addEventListener("mousedown", function (e) {
+                if (!searchWrap.contains(e.target)) {
+                    searchResults.classList.remove("open");
+                }
+            });
+
+            // Eventos Quiz y Resultados
+            vignetteToggleBtn.addEventListener("click", function () {
+                var expanded = vignetteToggleBtn.getAttribute("aria-expanded") === "true";
+                vignetteToggleBtn.setAttribute("aria-expanded", String(!expanded));
+                vignetteBody.hidden = expanded;
+                vignetteToggleIcon.textContent = expanded ? "+" : "−";
+            });
+
+            prevBtn.addEventListener("click", function () {
+                if (state.currentIndex > 0) {
+                    state.currentIndex -= 1;
+                    renderCurrentQuestion();
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                }
+            });
+
+            nextBtn.addEventListener("click", function () {
+                if (state.currentIndex < state.sessionQuestions.length - 1) {
+                    state.currentIndex += 1;
+                    renderCurrentQuestion();
+                    window.scrollTo({ top: 0, behavior: "smooth" });
+                } else {
+                    renderResults();
+                    switchView("result");
+                }
+            });
+
+            retryBtn.addEventListener("click", function () {
+                launchQuiz(prepareQuestions(state.sessionQuestions));
+            });
+
+            changeTopicsBtn.addEventListener("click", function () {
+                switchView("setup");
+            });
+
+            document.addEventListener("keydown", function (e) {
+                if (state.activeView !== "quiz") return;
+                var tag = document.activeElement ? document.activeElement.tagName : "";
+                if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+                if (e.key === "ArrowLeft") {
+                    prevBtn.click();
+                } else if (e.key === "ArrowRight") {
+                    nextBtn.click();
+                }
+            });
+
+            // Inicialización
+            loadPrefs();
+            renderSetupTopics();
+        })();
+    </script>
 </body>
 </html>
