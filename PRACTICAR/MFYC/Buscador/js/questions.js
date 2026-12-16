@@ -238,7 +238,8 @@ let questions = [
     "answer": [
       "D. El paciente presenta una patología obstructiva sin respuesta significativa a los broncodilatadores."
     ],
-    "comment": "NOTA: en el material no figuran los valores de la espirometría de esta viñeta, por lo que esta respuesta se basa en el cuadro clínico (verificá contra el resultado). El paciente es un fumador de 40 paquetes-año, con bronquitis crónica y disnea de esfuerzo: el cuadro es el de un EPOC. La espirometría típica del EPOC muestra un patrón obstructivo (cociente VEF1/CVF <70%) que no revierte de forma significativa tras el broncodilatador (aumento del VEF1 menor al 12% y 200 ml). La opción C describe el asma, en la que la obstrucción es reversible. La opción B (patrón restrictivo, con CVF disminuida y cociente normal o aumentado) no se corresponde con el cuadro clínico. La opción A es incorrecta: la espirometría de este paciente es patológica y no se explica solo por la edad."
+    "comment": "La espirometría muestra una FVC normal (4,18 L pre-BD [83,9%] y 4,23 L pos-BD [85,1%], descartando un patrón restrictivo, B) con una relación FEV1/FVC claramente disminuida tanto pre-BD (57,41%) como pos-BD (63,82%, <70%), lo que confirma obstrucción persistente al flujo aéreo incompatible con valores normales para la edad (A). Aunque el FEV1 pasa de 2,40 L a 2,73 L (+14,0% y +330 ml, respuesta broncodilatadora parcial en el límite), persiste la limitación obstructiva pos-BD (FEV1/FVC 63,82%) y, en un tabaquista intenso (IPA 40) con bronquitis crónica y disnea de esfuerzo, configura EPOC y no asma (C).",
+    "image": "https://raw.githubusercontent.com/Ezeote/medquizz/refs/heads/main/PRACTICAR/MFYC/2P2023/p13-2P2023.png"
   },
   {
     "numb": 14,
@@ -256,7 +257,8 @@ let questions = [
     "answer": [
       "B. El planteo diagnóstico en este paciente es EPOC estadío II (moderada)"
     ],
-    "comment": "NOTA: depende del resultado de la espirometría de la viñeta, que no figura en el material; confirmá que el VEF1 post-broncodilatador esté entre 50% y 79% del valor teórico. El diagnóstico clínico es EPOC (fumador, bronquitis crónica, disnea de esfuerzo, obstrucción no reversible), y se clasifica por el VEF1 en: leve (≥80%), moderado o estadío II (50-79%), grave (30-49%) y muy grave (<30%). La opción A es incorrecta: enfisema es un diagnóstico anatomopatológico/imagenológico (destrucción alveolar), y la clínica de este paciente corresponde a bronquitis crónica, y el término diagnóstico es EPOC. La opción D es incorrecta: la oximetría no define el diagnóstico (lo hace la espirometría), aunque se usa para valorar gravedad e hipoxemia. La opción C es incorrecta: la radiografía de tórax no confirma EPOC pero sí tiene implicancia diagnóstica, ya que permite descartar otras patologías (neoplasia, neumonía, insuficiencia cardíaca) y evaluar complicaciones.",
+    "comment": "En la espirometría de la viñeta se observa un cociente FEV1/FVC pos-BD de 63,82% (<70%, confirma EPOC) con un FEV1 pos-BD de 2,73 L (aproximadamente 67–70% del valor de referencia), valor comprendido entre el 50% y el 79%, lo que clasifica la limitación al flujo aéreo como EPOC estadío II / GOLD 2 (moderada). La opción A es incorrecta: enfisema es un concepto anatomopatológico/imagenológico, no el diagnóstico espirométrico clínico (el paciente además tiene fenotipo de bronquitis crónica). La opción D es incorrecta: la oximetría evalúa oxigenación/gravedad, pero no define el diagnóstico. La opción C es incorrecta: la radiografía de tórax sí tiene implicancia diagnóstica para descartar comorbilidades o diagnósticos diferenciales (neoplasia, insuficiencia cardíaca, neumonía).",
+    "image": "https://raw.githubusercontent.com/Ezeote/medquizz/refs/heads/main/PRACTICAR/MFYC/2P2023/p13-2P2023.png",
     "vignetteContext": "Viñeta 4 <br> Paciente de sexo masculino, de 72 años, con AP de HTA crónica en tratamiento con dieta hiposódica, tabaquista (IPA 40) en etapa de precontemplación, bronquitis crónica. El paciente está en seguimiento por disnea de esfuerzo. <br> Concurre a control con resultado de espirometría solicitada por su médico de referencia."
   },
   {
@@ -4598,6 +4600,7 @@ let questions = [
       "c. El bajo nivel educativo constituye un factor de riesgo para el desarrollo de ERC"
     ],
     "comment": "Correcta: c. De acuerdo con la clasificación conceptual de KDOQI de los factores de riesgo para ERC: los factores de susceptibilidad (edad avanzada, antecedentes familiares de ERC, bajo nivel socioeconómico/educativo) aumentan la vulnerabilidad al daño; mientras que los factores de inicio (HTA, diabetes, VIH, fármacos nefrotóxicos como AINEs diarios) inician directamente la lesión renal. Por eso las opciones a y d invierten las categorías, y en la pauta docente la opción c es la correcta.",
+    "image": "https://raw.githubusercontent.com/Ezeote/medquizz/refs/heads/main/PRACTICAR/MFYC/1P2023/p20-2023.png",
     "infoQuesto": "1er Parcial 2023"
   },
   {
@@ -4656,6 +4659,7 @@ let questions = [
       "d. Aceptar el cambio generacional de roles, pasar de ser sustento a ser sostenidos."
     ],
     "comment": "Correcta: d. En las etapas tardías del ciclo vital familiar (nido vacío y vejez, pareja de 70 y 71 años), la tarea evolutiva central implica renegociar la relación de pareja tras la partida de los hijos y aceptar el cambio generacional de roles (inversión progresiva del rol de cuidado y apoyo frente al envejecimiento). Comprometerse con un nuevo sistema corresponde a la formación de la pareja, integrar un nuevo miembro a la llegada de los hijos, y flexibilizar límites entre control e independencia a la familia con adolescentes (a, b y c incorrectas).",
+    "image": "https://raw.githubusercontent.com/Ezeote/medquizz/refs/heads/main/PRACTICAR/MFYC/1P2023/p23-2023.png",
     "infoQuesto": "1er Parcial 2023"
   },
   {
